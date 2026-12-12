@@ -1,0 +1,90 @@
+{
+  "engine": "vectorbt",
+  "workers": 16,
+  "batch": 8,
+  "requestedSeconds": 240.0,
+  "wallSeconds": 240.0,
+  "elapsedWithShutdown": 240.69182652999916,
+  "stopSeconds": 0.10596574500050338,
+  "supervisorReapSeconds": 0.5854907129996718,
+  "exitCode": 0,
+  "completed": 34340,
+  "completedIdRanges": [
+    [
+      0,
+      34292
+    ],
+    [
+      34300,
+      34316
+    ],
+    [
+      34324,
+      34332
+    ],
+    [
+      34348,
+      34364
+    ],
+    [
+      34372,
+      34380
+    ]
+  ],
+  "perSecond": 143.08333333333334,
+  "cpuSeconds": 3656.685836,
+  "meanCpuCores": 15.192397218956835,
+  "cpuPercentOfAvailable": 47.47624130924011,
+  "peakPssBytes": 13134270464,
+  "peakRssBytes": 19378364416,
+  "setupMilestonesSeconds": {
+    "python": 0.0346199899995554,
+    "imports": 1.203982207000081,
+    "input": 1.2237682569993922,
+    "jit": 9.32900761000019,
+    "pool": 9.452674898000623
+  },
+  "summedCompletedTaskPhaseSeconds": {
+    "signals": 32.57686018400818,
+    "simulation": 881.630587114063,
+    "metrics": 2747.6111920540006,
+    "write": 0.7419409839621949
+  },
+  "groups": {
+    "canonical": {
+      "completed": 34340,
+      "wallSeconds": 230.67092025000056,
+      "perSecond": 148.87008714744968
+    }
+  },
+  "brokerWarningsInCompletedTasks": {},
+  "failedTaskAttempts": 0,
+  "poolFailures": [],
+  "recoveredIds": [],
+  "failedIdsWithoutResult": [],
+  "taskErrors": [],
+  "stderrLineCount": 0,
+  "stderrExamples": [],
+  "memoryMinutes": [
+    {
+      "minute": 1,
+      "peakPssBytes": 13020816384,
+      "medianPssBytes": 7046809088
+    },
+    {
+      "minute": 2,
+      "peakPssBytes": 13134270464,
+      "medianPssBytes": 10100531200
+    },
+    {
+      "minute": 3,
+      "peakPssBytes": 12537102336,
+      "medianPssBytes": 10428876800
+    },
+    {
+      "minute": 4,
+      "peakPssBytes": 12339351552,
+      "medianPssBytes": 10903192064
+    }
+  ]
+}

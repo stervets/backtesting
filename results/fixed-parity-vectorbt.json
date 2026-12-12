@@ -1,0 +1,7 @@
+{
+  "overlap": 256,
+  "metricDifferences": {
+    "results/raw/study/tune-vectorbt-p24-b8/completed.jsonl": [],
+    "results/raw/study/fixed-vectorbt-p24-b8/completed.jsonl": []
+  }
+}

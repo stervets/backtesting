@@ -1,0 +1,33 @@
+{
+  "withinTolerance": 768,
+  "timeframes": {
+    "1": {
+      "withinTolerance": 0,
+      "metricDifferences": {
+        "trades": 256,
+        "executions": 256
+      }
+    },
+    "5": {
+      "withinTolerance": 0,
+      "metricDifferences": {
+        "trades": 256,
+        "executions": 256,
+        "equity": 256,
+        "baseBalance": 256
+      }
+    },
+    "15": {
+      "withinTolerance": 256,
+      "metricDifferences": {}
+    },
+    "30": {
+      "withinTolerance": 256,
+      "metricDifferences": {}
+    },
+    "60": {
+      "withinTolerance": 256,
+      "metricDifferences": {}
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "initialMissingIds": [
+    4221250,
+    4221251,
+    4221253,
+    4221255,
+    12663246,
+    12663253,
+    12663254,
+    12663255,
+    16884248
+  ],
+  "initialSeconds": 296.8152645079972,
+  "recovery": {
+    "engine": "backtesting",
+    "workers": 24,
+    "batch": 1,
+    "requestedSeconds": 120.0,
+    "wallSeconds": 16.415415382998617,
+    "elapsedWithShutdown": 16.415415382998617,
+    "stopSeconds": 0.00976328199976706,
+    "supervisorReapSeconds": 0.09038302699991618,
+    "exitCode": 0,
+    "completed": 9,
+    "completedIdRanges": [
+      [
+        4221250,
+        4221252
+      ],
+      [
+        4221253,
+        4221254
+      ],
+      [
+        4221255,
+        4221256
+      ],
+      [
+        12663246,
+        12663247
+      ],
+      [
+        12663253,
+        12663256
+      ],
+      [
+        16884248,
+        16884249
+      ]
+    ],
+    "perSecond": 0.5482651392008798,
+    "cpuSeconds": 24.281135,
+    "meanCpuCores": 1.4791666511922614,
+    "cpuPercentOfAvailable": 4.622395784975817,
+    "peakPssBytes": 1389705216,
+    "peakRssBytes": 7706906624,
+    "setupMilestonesSeconds": {
+      "python": 0.029185859999415698,
+      "imports": 0.318692345997988,
+      "input": 0.3863029739986814,
+      "pool": 0.4116559289977886
+    },
+    "summedCompletedTaskPhaseSeconds": {
+      "signals": 0.017286611000599805,
+      "simulation": 23.697705659007624,
+      "metrics": 0.025286357995355502,
+      "write": 0.0003417550069571007
+    },
+    "groups": {
+      "5-4221250": {
+        "completed": 2,
+        "wallSeconds": 3.0352913079987047,
+        "perSecond": 0.658915338613309
+      },
+      "5-4221253": {
+        "completed": 1,
+        "wallSeconds": 2.715973569000198,
+        "perSecond": 0.3681920956131098
+      },
+      "5-4221255": {
+        "completed": 1,
+        "wallSeconds": 2.7345048259994655,
+        "perSecond": 0.3656969227086657
+      },
+      "30-12663246": {
+        "completed": 1,
+        "wallSeconds": 2.3775077770005737,
+        "perSecond": 0.4206085084868089
+      },
+      "30-12663253": {
+        "completed": 3,
+        "wallSeconds": 2.7304616299988993,
+        "perSecond": 1.0987153113743662
+      },
+      "60-16884248": {
+        "completed": 1,
+        "wallSeconds": 2.335073114001716,
+        "perSecond": 0.42825211510669003
+      }
+    },
+    "brokerWarningsInCompletedTasks": {
+      "openPositionAtEnd": 6
+    },
+    "failedTaskAttempts": 0,
+    "poolFailures": [],
+    "recoveredIds": [],
+    "failedIdsWithoutResult": [],
+    "taskErrors": [],
+    "stderrLineCount": 0,
+    "stderrExamples": []
+  }
+}

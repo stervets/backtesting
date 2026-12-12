@@ -1,0 +1,39 @@
+{
+  "engine": "vectorbt",
+  "workers": 16,
+  "batch": 8,
+  "status": "manually stopped after kernel OOM and renewed memory growth",
+  "lastSavedSinceStartSeconds": 1598.439502403,
+  "completed": 251092,
+  "poolFailures": [
+    {
+      "event": "pool-broken",
+      "at": 11145.622104347,
+      "exitCodes": [
+        -15,
+        -15,
+        -15,
+        -9,
+        -15,
+        -15,
+        -15,
+        -15,
+        -15,
+        -15,
+        -15,
+        -15,
+        -15,
+        -15,
+        -15,
+        -15
+      ],
+      "sinceStartSeconds": 941.386586785
+    }
+  ],
+  "kernelEvidence": {
+    "signal": "SIGKILL",
+    "reason": "global OOM killer",
+    "workerAnonRssKiB": 4154940
+  },
+  "notes": "This attempt used cached Orders and initial cash access; no results from it enter the primary count."
+}

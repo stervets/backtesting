@@ -1,0 +1,669 @@
+{
+  "chosen": {
+    "workers": 24,
+    "batch": 1
+  },
+  "trials": [
+    {
+      "engine": "backtesting",
+      "workers": 1,
+      "batch": 1,
+      "requestedSeconds": 55.0,
+      "wallSeconds": 55.0,
+      "elapsedWithShutdown": 55.15276640400043,
+      "stopSeconds": 0.008833665999190998,
+      "supervisorReapSeconds": 0.1437473100004354,
+      "exitCode": 0,
+      "completed": 17,
+      "completedIdRanges": [
+        [
+          0,
+          17
+        ]
+      ],
+      "perSecond": 0.3090909090909091,
+      "cpuSeconds": 54.560346,
+      "meanCpuCores": 0.9892585550530525,
+      "cpuPercentOfAvailable": 3.0914329845407886,
+      "peakPssBytes": 576371712,
+      "peakRssBytes": 814551040,
+      "setupMilestonesSeconds": {
+        "python": 0.03185114200005046,
+        "imports": 0.3570997660008288,
+        "input": 0.43787193600019236,
+        "pool": 0.4409412720006003
+      },
+      "summedCompletedTaskPhaseSeconds": {
+        "signals": 0.012862810998740315,
+        "simulation": 53.35500055100056,
+        "metrics": 0.06786852199911664,
+        "write": 0.000794836998466053
+      },
+      "groups": {
+        "canonical": {
+          "completed": 17,
+          "wallSeconds": 54.562011961999815,
+          "perSecond": 0.31157208813780174
+        }
+      },
+      "brokerWarningsInCompletedTasks": {
+        "insufficientMargin": 758943
+      },
+      "failedTaskAttempts": 0,
+      "poolFailures": [],
+      "recoveredIds": [],
+      "failedIdsWithoutResult": [],
+      "taskErrors": [],
+      "stderrLineCount": 0,
+      "stderrExamples": []
+    },
+    {
+      "engine": "backtesting",
+      "workers": 8,
+      "batch": 1,
+      "requestedSeconds": 55.0,
+      "wallSeconds": 55.0,
+      "elapsedWithShutdown": 55.1903898770006,
+      "stopSeconds": 0.018784132999826397,
+      "supervisorReapSeconds": 0.17133909200038033,
+      "exitCode": 0,
+      "completed": 104,
+      "completedIdRanges": [
+        [
+          0,
+          88
+        ],
+        [
+          96,
+          112
+        ]
+      ],
+      "perSecond": 1.8909090909090909,
+      "cpuSeconds": 428.732535,
+      "meanCpuCores": 7.768246173935165,
+      "cpuPercentOfAvailable": 24.27576929354739,
+      "peakPssBytes": 2343766016,
+      "peakRssBytes": 4199915520,
+      "setupMilestonesSeconds": {
+        "python": 0.034766385000693845,
+        "imports": 0.4083831000007194,
+        "input": 0.5108720140005971,
+        "pool": 0.5250564280004255
+      },
+      "summedCompletedTaskPhaseSeconds": {
+        "signals": 0.3002932960016551,
+        "simulation": 390.46081460200094,
+        "metrics": 0.5094837619963073,
+        "write": 0.005288636998557195
+      },
+      "groups": {
+        "canonical": {
+          "completed": 104,
+          "wallSeconds": 54.48871550900003,
+          "perSecond": 1.9086520764619983
+        }
+      },
+      "brokerWarningsInCompletedTasks": {
+        "insufficientMargin": 4643208
+      },
+      "failedTaskAttempts": 16,
+      "poolFailures": [
+        {
+          "event": "pool-broken",
+          "at": 7695.658121681,
+          "exitCodes": [
+            -15,
+            -15,
+            -15,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "pool-broken",
+          "at": 7697.10015218,
+          "exitCodes": [
+            -4,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15,
+            -15,
+            -15
+          ]
+        }
+      ],
+      "recoveredIds": [],
+      "failedIdsWithoutResult": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "taskErrors": [
+        {
+          "event": "task-error",
+          "at": 7695.658166716,
+          "attempt": 0,
+          "ids": [
+            88
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -15,
+            -15,
+            -15,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7695.65824911,
+          "attempt": 0,
+          "ids": [
+            89
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -15,
+            -15,
+            -15,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7695.658268898,
+          "attempt": 0,
+          "ids": [
+            90
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -15,
+            -15,
+            -15,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7695.65828001,
+          "attempt": 0,
+          "ids": [
+            91
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -15,
+            -15,
+            -15,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7695.658288312,
+          "attempt": 0,
+          "ids": [
+            92
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -15,
+            -15,
+            -15,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7695.658296643,
+          "attempt": 0,
+          "ids": [
+            93
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -15,
+            -15,
+            -15,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7695.658307992,
+          "attempt": 0,
+          "ids": [
+            94
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -15,
+            -15,
+            -15,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7695.658314631,
+          "attempt": 0,
+          "ids": [
+            95
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -15,
+            -15,
+            -15,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7697.100207296,
+          "attempt": 1,
+          "ids": [
+            88
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -4,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7697.100269697,
+          "attempt": 1,
+          "ids": [
+            89
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -4,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7697.100290647,
+          "attempt": 1,
+          "ids": [
+            90
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -4,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7697.100307658,
+          "attempt": 1,
+          "ids": [
+            91
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -4,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7697.100325123,
+          "attempt": 1,
+          "ids": [
+            92
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -4,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7697.100340546,
+          "attempt": 1,
+          "ids": [
+            93
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -4,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7697.100355328,
+          "attempt": 1,
+          "ids": [
+            94
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -4,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15,
+            -15,
+            -15
+          ]
+        },
+        {
+          "event": "task-error",
+          "at": 7697.100369365,
+          "attempt": 1,
+          "ids": [
+            95
+          ],
+          "error": "concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.",
+          "workerExitCodes": [
+            -4,
+            -15,
+            -4,
+            -15,
+            -15,
+            -15,
+            -15,
+            -15
+          ]
+        }
+      ],
+      "stderrLineCount": 69,
+      "stderrExamples": [
+        "Fatal Python error: Illegal instruction",
+        "Current thread (most recent call first):",
+        "  File \".venv/lib/python3.12/site-packages/backtesting/backtesting.py\", line 864 in next",
+        "  File \".venv/lib/python3.12/site-packages/backtesting/backtesting.py\", line 1349 in run",
+        "  File \".venv/lib/python3.12/site-packages/backtesting/lib.py\", line 548 in run",
+        "  File \"backtesting_py_benchmark.py\", line 69 in run",
+        "  File \"measure.py\", line 51 in simulate",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/concurrent/futures/process.py\", line 264 in _process_worker",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/process.py\", line 108 in run",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/process.py\", line 314 in _bootstrap",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/popen_fork.py\", line 71 in _launch",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/popen_fork.py\", line 19 in __init__",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/context.py\", line 282 in _Popen",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/process.py\", line 121 in start",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/concurrent/futures/process.py\", line 799 in _spawn_process",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/concurrent/futures/process.py\", line 789 in _launch_processes",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/concurrent/futures/process.py\", line 762 in _start_executor_manager_thread",
+        "  File \"~/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/concurrent/futures/process.py\", line 823 in submit",
+        "  File \"measure.py\", line 112 in worker",
+        "  File \"measure.py\", line 335 in <module>"
+      ]
+    },
+    {
+      "engine": "backtesting",
+      "workers": 16,
+      "batch": 1,
+      "requestedSeconds": 55.0,
+      "wallSeconds": 55.0,
+      "elapsedWithShutdown": 55.187412074999884,
+      "stopSeconds": 0.034755296999719576,
+      "supervisorReapSeconds": 0.15242411700000957,
+      "exitCode": 0,
+      "completed": 163,
+      "completedIdRanges": [
+        [
+          0,
+          158
+        ],
+        [
+          159,
+          162
+        ],
+        [
+          163,
+          165
+        ]
+      ],
+      "perSecond": 2.963636363636364,
+      "cpuSeconds": 869.338294,
+      "meanCpuCores": 15.752474365323858,
+      "cpuPercentOfAvailable": 49.226482391637056,
+      "peakPssBytes": 4124186624,
+      "peakRssBytes": 7822086144,
+      "setupMilestonesSeconds": {
+        "python": 0.032809956000164675,
+        "imports": 0.38987927900052455,
+        "input": 0.4808954440004527,
+        "pool": 0.5015147350004554
+      },
+      "summedCompletedTaskPhaseSeconds": {
+        "signals": 0.3591080340092958,
+        "simulation": 833.1591419659972,
+        "metrics": 0.8267515930037916,
+        "write": 0.008206258000427624
+      },
+      "groups": {
+        "canonical": {
+          "completed": 163,
+          "wallSeconds": 54.518972367999595,
+          "perSecond": 2.989784893591911
+        }
+      },
+      "brokerWarningsInCompletedTasks": {
+        "insufficientMargin": 7277107
+      },
+      "failedTaskAttempts": 0,
+      "poolFailures": [],
+      "recoveredIds": [],
+      "failedIdsWithoutResult": [],
+      "taskErrors": [],
+      "stderrLineCount": 0,
+      "stderrExamples": []
+    },
+    {
+      "engine": "backtesting",
+      "workers": 24,
+      "batch": 1,
+      "requestedSeconds": 55.0,
+      "wallSeconds": 55.0,
+      "elapsedWithShutdown": 55.14119694100009,
+      "stopSeconds": 0.04496765000021696,
+      "supervisorReapSeconds": 0.09604919699995662,
+      "exitCode": 0,
+      "completed": 196,
+      "completedIdRanges": [
+        [
+          0,
+          191
+        ],
+        [
+          193,
+          194
+        ],
+        [
+          196,
+          198
+        ],
+        [
+          200,
+          201
+        ],
+        [
+          204,
+          205
+        ]
+      ],
+      "perSecond": 3.5636363636363635,
+      "cpuSeconds": 1305.172325,
+      "meanCpuCores": 23.66964080225728,
+      "cpuPercentOfAvailable": 73.967627507054,
+      "peakPssBytes": 6471449600,
+      "peakRssBytes": 12010930176,
+      "setupMilestonesSeconds": {
+        "python": 0.030660935000014433,
+        "imports": 0.36890702200071246,
+        "input": 0.45857450700077607,
+        "pool": 0.4908422950002205
+      },
+      "summedCompletedTaskPhaseSeconds": {
+        "signals": 0.889514613009851,
+        "simulation": 1222.9728176819926,
+        "metrics": 1.2894868850034982,
+        "write": 0.01044156700027088
+      },
+      "groups": {
+        "canonical": {
+          "completed": 196,
+          "wallSeconds": 54.54130783899927,
+          "perSecond": 3.5936065299089135
+        }
+      },
+      "brokerWarningsInCompletedTasks": {
+        "insufficientMargin": 8750425
+      },
+      "failedTaskAttempts": 0,
+      "poolFailures": [],
+      "recoveredIds": [],
+      "failedIdsWithoutResult": [],
+      "taskErrors": [],
+      "stderrLineCount": 0,
+      "stderrExamples": []
+    },
+    {
+      "engine": "backtesting",
+      "workers": 32,
+      "batch": 1,
+      "requestedSeconds": 55.0,
+      "wallSeconds": 55.0,
+      "elapsedWithShutdown": 55.21702363900022,
+      "stopSeconds": 0.07203332700009923,
+      "supervisorReapSeconds": 0.14476371399996424,
+      "exitCode": 0,
+      "completed": 193,
+      "completedIdRanges": [
+        [
+          0,
+          192
+        ],
+        [
+          193,
+          194
+        ]
+      ],
+      "perSecond": 3.5090909090909093,
+      "cpuSeconds": 1699.576229,
+      "meanCpuCores": 30.77993193026029,
+      "cpuPercentOfAvailable": 96.1872872820634,
+      "peakPssBytes": 8159913984,
+      "peakRssBytes": 15544623104,
+      "setupMilestonesSeconds": {
+        "python": 0.0286264910000682,
+        "imports": 0.31411471699993854,
+        "input": 0.39265626599990355,
+        "pool": 0.4234167240001625
+      },
+      "summedCompletedTaskPhaseSeconds": {
+        "signals": 1.435827366999547,
+        "simulation": 1596.7090104129938,
+        "metrics": 1.328980823001075,
+        "write": 0.010367169004894095
+      },
+      "groups": {
+        "canonical": {
+          "completed": 193,
+          "wallSeconds": 54.60722176600029,
+          "perSecond": 3.534331060221896
+        }
+      },
+      "brokerWarningsInCompletedTasks": {
+        "insufficientMargin": 8616498
+      },
+      "failedTaskAttempts": 0,
+      "poolFailures": [],
+      "recoveredIds": [],
+      "failedIdsWithoutResult": [],
+      "taskErrors": [],
+      "stderrLineCount": 0,
+      "stderrExamples": []
+    }
+  ]
+}

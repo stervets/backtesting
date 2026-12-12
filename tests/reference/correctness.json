@@ -1,0 +1,2093 @@
+{
+  "tolerances": {
+    "roi": [
+      0,
+      1e-05
+    ],
+    "drawdown": [
+      0,
+      1e-05
+    ],
+    "trades": [
+      0,
+      0
+    ],
+    "fees": [
+      1e-05,
+      0.01
+    ],
+    "profitFactor": [
+      0.0003,
+      1e-06
+    ],
+    "executions": [
+      0,
+      0
+    ],
+    "equity": [
+      0.0001,
+      1e-12
+    ],
+    "quoteBalance": [
+      0.0001,
+      1e-10
+    ],
+    "baseBalance": [
+      0.0001,
+      1e-17
+    ]
+  },
+  "traceTolerances": {
+    "price": [
+      2e-07,
+      0
+    ],
+    "fee": [
+      1e-05,
+      1e-11
+    ],
+    "quantity": [
+      1e-05,
+      1e-17
+    ]
+  },
+  "scenarios": {
+    "stopLoss": {
+      "id": 0,
+      "ohlc": [
+        87386.7,
+        87386.7,
+        87190.2,
+        87296.9
+      ],
+      "entry": {
+        "orderId": 9,
+        "t": 1764551340,
+        "instrument": "bybit_BTCUSDT",
+        "side": "buy",
+        "reason": "market",
+        "marketPrice": "87647.9",
+        "price": 87647.9,
+        "quantity": 0.11363643071618824,
+        "cost": "9959.994515769395854231",
+        "fee": 9.959994515769395
+      },
+      "stop": 87209.6605,
+      "take": 88524.379,
+      "executions": {
+        "ts": [
+          {
+            "orderId": 10,
+            "t": 1764551460,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "stopLoss",
+            "marketPrice": "87209.6605",
+            "price": 87209.6605,
+            "quantity": 0.11363643071618824,
+            "cost": "9910.19454319054887496",
+            "fee": 9.91019454319055
+          }
+        ],
+        "gpu": [
+          {
+            "t": 1764551460,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 87209.66
+          }
+        ],
+        "backtesting": [
+          {
+            "t": 1764551460,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 87209.66049999998,
+            "quantity": 0.11363643071618812,
+            "fee": 9.910194543190535
+          }
+        ],
+        "vectorbt": [
+          {
+            "t": 1764551460,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 87209.6605,
+            "quantity": 0.1136364307161883,
+            "fee": 9.910194543190553
+          }
+        ]
+      }
+    },
+    "takeProfit": {
+      "id": 0,
+      "ohlc": [
+        89572.0,
+        90183.5,
+        89572.0,
+        90158.1
+      ],
+      "entry": {
+        "orderId": 585,
+        "t": 1764687480,
+        "instrument": "bybit_BTCUSDT",
+        "side": "buy",
+        "reason": "market",
+        "marketPrice": "89098.3",
+        "price": 89098.3,
+        "quantity": 0.06300548784845458,
+        "cost": "5613.681857967960437919",
+        "fee": 5.61368185796796
+      },
+      "stop": 88652.8085,
+      "take": 89989.283,
+      "executions": {
+        "ts": [
+          {
+            "orderId": 586,
+            "t": 1764687840,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "takeProfit",
+            "marketPrice": "89989.283",
+            "price": 89989.283,
+            "quantity": 0.06300548784845458,
+            "cost": "5669.818676547640042298",
+            "fee": 5.66981867654764
+          }
+        ],
+        "gpu": [
+          {
+            "t": 1764687840,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 89989.28
+          }
+        ],
+        "backtesting": [
+          {
+            "t": 1764687840,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 89989.28300000001,
+            "quantity": 0.06300548784845467,
+            "fee": 5.669818676547648
+          }
+        ],
+        "vectorbt": [
+          {
+            "t": 1764687840,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 89989.283,
+            "quantity": 0.06300548784845676,
+            "fee": 5.669818676547837
+          }
+        ]
+      }
+    },
+    "lastOpen": {
+      "id": 4221000,
+      "metrics": {
+        "ts": {
+          "roi": -0.9999999999983742,
+          "drawdown": 0.9999999999983943,
+          "trades": 13157,
+          "fees": 9580.4886903854,
+          "profitFactor": 0.11822811066462313,
+          "executions": 26315,
+          "equity": 1.6259092507e-08,
+          "quoteBalance": 3.6774e-14,
+          "baseBalance": 2.72743e-13
+        },
+        "gpu": {
+          "roi": -1,
+          "drawdown": 1,
+          "trades": 13157,
+          "fees": 9580.1181640625,
+          "profitFactor": 0.11822978407144547,
+          "executions": 26315,
+          "equity": 1.6258956847536865e-08,
+          "quoteBalance": 0,
+          "baseBalance": 2.7274132930431294e-13
+        },
+        "backtesting": {
+          "roi": -0.9999999999983741,
+          "drawdown": 0.9999999999983944,
+          "trades": 13157,
+          "fees": 9580.488690385411,
+          "profitFactor": 0.11822811066462274,
+          "executions": 26315,
+          "equity": 1.625909311681746e-08,
+          "quoteBalance": 3.738351745883508e-14,
+          "baseBalance": 2.72743e-13
+        },
+        "vectorbt": {
+          "roi": -1.0,
+          "drawdown": 1.0,
+          "trades": 12467,
+          "fees": 9580.488690335911,
+          "profitFactor": 0.11822811066452492,
+          "executions": 24935,
+          "equity": 0.0,
+          "quoteBalance": 0.0,
+          "baseBalance": 0.0
+        }
+      },
+      "lastFill": {
+        "ts": {
+          "orderId": 26315,
+          "t": 1796082600,
+          "instrument": "bybit_BTCUSDT",
+          "side": "buy",
+          "reason": "market",
+          "marketPrice": "59743.3",
+          "price": 59743.3,
+          "quantity": 2.72743e-13,
+          "cost": "0.000000016294566871",
+          "fee": 1.6294567e-11
+        },
+        "gpu": {
+          "t": 1796082600,
+          "side": "buy",
+          "reason": "market",
+          "price": 59743.3
+        },
+        "backtesting": {
+          "t": 1796082600,
+          "side": "buy",
+          "reason": "market",
+          "price": 59743.3,
+          "quantity": 2.72743e-13,
+          "fee": 1.6294566871900002e-11
+        },
+        "vectorbt": {
+          "t": 1794463200,
+          "side": "buy",
+          "reason": "market",
+          "price": 73584.9,
+          "quantity": 9.989539041155135e-13,
+          "fee": 7.350792313893983e-11
+        }
+      }
+    }
+  },
+  "controls": [
+    {
+      "id": 0,
+      "params": [
+        1,
+        5,
+        6,
+        5,
+        10
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -1,
+          "drawdown": 1,
+          "trades": 20095,
+          "fees": 10033.918216618684,
+          "profitFactor": 0.05524535335759036,
+          "executions": 40190,
+          "equity": 5.5733e-14,
+          "quoteBalance": 5.5733e-14,
+          "baseBalance": 0
+        },
+        "gpu": {
+          "roi": -1,
+          "drawdown": 1,
+          "trades": 48226,
+          "fees": 10033.5771484375,
+          "profitFactor": 0.055246129631996155,
+          "executions": 96452,
+          "equity": 0,
+          "quoteBalance": 0,
+          "baseBalance": 0
+        },
+        "backtesting": {
+          "roi": -1.0,
+          "drawdown": 1.0,
+          "trades": 20103,
+          "fees": 10033.918216618678,
+          "profitFactor": 0.05524535335759022,
+          "executions": 40206,
+          "equity": 5.569669694810032e-14,
+          "quoteBalance": 5.569669694810032e-14,
+          "baseBalance": 0.0
+        },
+        "vectorbt": {
+          "roi": -1.0,
+          "drawdown": 1.0,
+          "trades": 12844,
+          "fees": 10033.918216552504,
+          "profitFactor": 0.05524535335762182,
+          "executions": 25689,
+          "equity": 0.0,
+          "quoteBalance": 0.0,
+          "baseBalance": 0.0
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 40190,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 19903,
+            "stopLoss": 94,
+            "takeProfit": 98
+          },
+          "lastFill": {
+            "orderId": 83092,
+            "t": 1795241700,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "market",
+            "marketPrice": "55727.8",
+            "price": 55727.8,
+            "quantity": 1e-18,
+            "cost": "0.000000000000055727",
+            "fee": 5.6e-17
+          },
+          "netPnL": -10000.0
+        },
+        "gpu": {
+          "fills": 96452,
+          "firstTraceMismatch": {
+            "index": 39960,
+            "fields": [
+              "t",
+              "price"
+            ],
+            "ts": {
+              "orderId": 39963,
+              "t": 1774127940,
+              "instrument": "bybit_BTCUSDT",
+              "side": "buy",
+              "reason": "market",
+              "marketPrice": "70373.9",
+              "price": 70373.9,
+              "quantity": 1e-18,
+              "cost": "0.000000000000070373",
+              "fee": 7.1e-17
+            },
+            "actual": {
+              "t": 1774126620,
+              "side": "buy",
+              "reason": "market",
+              "price": 70457.4
+            }
+          },
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.005000000004656613
+          },
+          "metricMismatches": [
+            "trades",
+            "fees",
+            "executions"
+          ],
+          "reasons": {
+            "market": 47928,
+            "stopLoss": 138,
+            "takeProfit": 160
+          },
+          "lastFill": {
+            "t": 1787851800,
+            "side": "sell",
+            "reason": "market",
+            "price": 80716.1
+          },
+          "netPnL": -10000
+        },
+        "backtesting": {
+          "fills": 40206,
+          "firstTraceMismatch": {
+            "index": 39960,
+            "fields": [
+              "t",
+              "price"
+            ],
+            "ts": {
+              "orderId": 39963,
+              "t": 1774127940,
+              "instrument": "bybit_BTCUSDT",
+              "side": "buy",
+              "reason": "market",
+              "marketPrice": "70373.9",
+              "price": 70373.9,
+              "quantity": 1e-18,
+              "cost": "0.000000000000070373",
+              "fee": 7.1e-17
+            },
+            "actual": {
+              "t": 1774126620,
+              "side": "buy",
+              "reason": "market",
+              "price": 70457.4,
+              "quantity": 1e-18,
+              "fee": 7.04574e-17
+            }
+          },
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 2.9103830456733704e-11,
+            "fee": 1.4210854715202004e-14,
+            "quantity": 1.3877787807814457e-16
+          },
+          "metricMismatches": [
+            "trades",
+            "executions"
+          ],
+          "reasons": {
+            "market": 19911,
+            "stopLoss": 94,
+            "takeProfit": 98
+          },
+          "lastFill": {
+            "t": 1795241700,
+            "side": "sell",
+            "reason": "market",
+            "price": 55727.8,
+            "quantity": 1e-18,
+            "fee": 5.572780000000001e-17
+          },
+          "netPnL": -10000.0
+        },
+        "vectorbt": {
+          "fills": 25689,
+          "firstTraceMismatch": {
+            "index": 25689,
+            "fields": [
+              "length"
+            ],
+            "ts": {
+              "orderId": 25690,
+              "t": 1770751440,
+              "instrument": "bybit_BTCUSDT",
+              "side": "sell",
+              "reason": "market",
+              "marketPrice": "68825.1",
+              "price": 68825.1,
+              "quantity": 9.97766e-13,
+              "cost": "0.000000068671344726",
+              "fee": 6.8671345e-11
+            },
+            "actual": null
+          },
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.858069254012662e-12,
+            "quantity": 2.3869795029440866e-15
+          },
+          "metricMismatches": [
+            "trades",
+            "executions"
+          ],
+          "reasons": {
+            "market": 12726,
+            "stopLoss": 58,
+            "takeProfit": 60
+          },
+          "lastFill": {
+            "t": 1770751380,
+            "side": "buy",
+            "reason": "market",
+            "price": 68852.1,
+            "quantity": 9.977661040706587e-13,
+            "fee": 6.869829157407385e-11
+          },
+          "netPnL": -10000.0
+        }
+      }
+    },
+    {
+      "id": 353605,
+      "params": [
+        1,
+        10,
+        112,
+        23,
+        17
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.9999207503759865,
+          "drawdown": 0.9999227490609216,
+          "trades": 4564,
+          "fees": 9465.490470550789,
+          "profitFactor": 0.27264966114637623,
+          "executions": 9128,
+          "equity": 0.7924962401350264,
+          "quoteBalance": 0.7924962401350264,
+          "baseBalance": 0
+        },
+        "gpu": {
+          "roi": -0.9999207258224487,
+          "drawdown": 0.9999227523803711,
+          "trades": 4564,
+          "fees": 9465.453125,
+          "profitFactor": 0.2726494073867798,
+          "executions": 9128,
+          "equity": 0.7924909591674805,
+          "quoteBalance": 0.7924909591674805,
+          "baseBalance": 0
+        },
+        "backtesting": {
+          "roi": -0.9999207503759865,
+          "drawdown": 0.9999227490609216,
+          "trades": 4564,
+          "fees": 9465.490470550792,
+          "profitFactor": 0.2726496611463767,
+          "executions": 9128,
+          "equity": 0.7924962401350321,
+          "quoteBalance": 0.7924962401350321,
+          "baseBalance": 0.0
+        },
+        "vectorbt": {
+          "roi": -0.9999207503759865,
+          "drawdown": 0.9999227490609216,
+          "trades": 4564,
+          "fees": 9465.490470550762,
+          "profitFactor": 0.2726496611463903,
+          "executions": 9128,
+          "equity": 0.7924962401353883,
+          "quoteBalance": 0.7924962401353883,
+          "baseBalance": 0.0
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 9128,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 4420,
+            "takeProfit": 144
+          },
+          "lastFill": {
+            "orderId": 9128,
+            "t": 1796076960,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "takeProfit",
+            "marketPrice": "59204.2482",
+            "price": 59204.2482,
+            "quantity": 1.3399199445702e-05,
+            "cost": "0.793289529664643631",
+            "fee": 0.000793289529664644
+          },
+          "netPnL": -9999.207503759864
+        },
+        "gpu": {
+          "fills": 9128,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.006300000008195639
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 4420,
+            "takeProfit": 144
+          },
+          "lastFill": {
+            "t": 1796076960,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 59204.245
+          },
+          "netPnL": -9999.207509040833
+        },
+        "backtesting": {
+          "fills": 9128,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 1.4551915228366852e-11,
+            "fee": 1.4210854715202004e-14,
+            "quantity": 1.5265566588595902e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 4420,
+            "takeProfit": 144
+          },
+          "lastFill": {
+            "t": 1796076960,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 59204.248199999995,
+            "quantity": 1.3399199445702e-05,
+            "fee": 0.0007932895296646436
+          },
+          "netPnL": -9999.207503759864
+        },
+        "vectorbt": {
+          "fills": 9128,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.950439809661475e-12,
+            "quantity": 2.0886070650760757e-15
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 4420,
+            "takeProfit": 144
+          },
+          "lastFill": {
+            "t": 1796076960,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 59204.2482,
+            "quantity": 1.339919944570892e-05,
+            "fee": 0.0007932895296650534
+          },
+          "netPnL": -9999.207503759864
+        }
+      }
+    },
+    {
+      "id": 4221000,
+      "params": [
+        5,
+        5,
+        6,
+        5,
+        10
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.9999999999983742,
+          "drawdown": 0.9999999999983943,
+          "trades": 13157,
+          "fees": 9580.4886903854,
+          "profitFactor": 0.11822811066462313,
+          "executions": 26315,
+          "equity": 1.6259092507e-08,
+          "quoteBalance": 3.6774e-14,
+          "baseBalance": 2.72743e-13
+        },
+        "gpu": {
+          "roi": -1,
+          "drawdown": 1,
+          "trades": 13157,
+          "fees": 9580.1181640625,
+          "profitFactor": 0.11822978407144547,
+          "executions": 26315,
+          "equity": 1.6258956847536865e-08,
+          "quoteBalance": 0,
+          "baseBalance": 2.7274132930431294e-13
+        },
+        "backtesting": {
+          "roi": -0.9999999999983741,
+          "drawdown": 0.9999999999983944,
+          "trades": 13157,
+          "fees": 9580.488690385411,
+          "profitFactor": 0.11822811066462274,
+          "executions": 26315,
+          "equity": 1.625909311681746e-08,
+          "quoteBalance": 3.738351745883508e-14,
+          "baseBalance": 2.72743e-13
+        },
+        "vectorbt": {
+          "roi": -1.0,
+          "drawdown": 1.0,
+          "trades": 12467,
+          "fees": 9580.488690335911,
+          "profitFactor": 0.11822811066452492,
+          "executions": 24935,
+          "equity": 0.0,
+          "quoteBalance": 0.0,
+          "baseBalance": 0.0
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 26315,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 12455,
+            "stopLoss": 446,
+            "takeProfit": 256
+          },
+          "lastFill": {
+            "orderId": 26315,
+            "t": 1796082600,
+            "instrument": "bybit_BTCUSDT",
+            "side": "buy",
+            "reason": "market",
+            "marketPrice": "59743.3",
+            "price": 59743.3,
+            "quantity": 2.72743e-13,
+            "cost": "0.000000016294566871",
+            "fee": 1.6294567e-11
+          },
+          "netPnL": -9999.99999998374
+        },
+        "gpu": {
+          "fills": 26315,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.005000000004656613
+          },
+          "metricMismatches": [
+            "fees"
+          ],
+          "reasons": {
+            "market": 12455,
+            "stopLoss": 446,
+            "takeProfit": 256
+          },
+          "lastFill": {
+            "t": 1796082600,
+            "side": "buy",
+            "reason": "market",
+            "price": 59743.3
+          },
+          "netPnL": -9999.999999983742
+        },
+        "backtesting": {
+          "fills": 26315,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 2.9103830456733704e-11,
+            "fee": 1.9539925233402755e-14,
+            "quantity": 2.220446049250313e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 12455,
+            "stopLoss": 446,
+            "takeProfit": 256
+          },
+          "lastFill": {
+            "t": 1796082600,
+            "side": "buy",
+            "reason": "market",
+            "price": 59743.3,
+            "quantity": 2.72743e-13,
+            "fee": 1.6294566871900002e-11
+          },
+          "netPnL": -9999.99999998374
+        },
+        "vectorbt": {
+          "fills": 24935,
+          "firstTraceMismatch": {
+            "index": 24935,
+            "fields": [
+              "length"
+            ],
+            "ts": {
+              "orderId": 24936,
+              "t": 1794463500,
+              "instrument": "bybit_BTCUSDT",
+              "side": "sell",
+              "reason": "market",
+              "marketPrice": "73620.7",
+              "price": 73620.7,
+              "quantity": 9.98954e-13,
+              "cost": "0.000000073543692747",
+              "fee": 7.3543693e-11
+            },
+            "actual": null
+          },
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.8776091792460647e-12,
+            "quantity": 2.220446049250313e-15
+          },
+          "metricMismatches": [
+            "trades",
+            "executions",
+            "equity",
+            "baseBalance"
+          ],
+          "reasons": {
+            "market": 11842,
+            "stopLoss": 395,
+            "takeProfit": 230
+          },
+          "lastFill": {
+            "t": 1794463200,
+            "side": "buy",
+            "reason": "market",
+            "price": 73584.9,
+            "quantity": 9.989539041155135e-13,
+            "fee": 7.350792313893983e-11
+          },
+          "netPnL": -10000.0
+        }
+      }
+    },
+    {
+      "id": 4316593,
+      "params": [
+        5,
+        6,
+        84,
+        17,
+        11
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.9504148248658214,
+          "drawdown": 0.952336102926634,
+          "trades": 1351,
+          "fees": 9124.545490978044,
+          "profitFactor": 0.4353791674824785,
+          "executions": 2702,
+          "equity": 495.8517513417862,
+          "quoteBalance": 495.8517513417862,
+          "baseBalance": 0
+        },
+        "gpu": {
+          "roi": -0.9504144191741943,
+          "drawdown": 0.9523357152938843,
+          "trades": 1351,
+          "fees": 9124.5625,
+          "profitFactor": 0.4353804588317871,
+          "executions": 2702,
+          "equity": 495.855712890625,
+          "quoteBalance": 495.855712890625,
+          "baseBalance": 0
+        },
+        "backtesting": {
+          "roi": -0.9504148248658213,
+          "drawdown": 0.952336102926634,
+          "trades": 1351,
+          "fees": 9124.545490978026,
+          "profitFactor": 0.4353791674824774,
+          "executions": 2702,
+          "equity": 495.85175134178724,
+          "quoteBalance": 495.85175134178724,
+          "baseBalance": 0.0
+        },
+        "vectorbt": {
+          "roi": -0.9504148248658143,
+          "drawdown": 0.9523361029266272,
+          "trades": 1351,
+          "fees": 9124.545490977904,
+          "profitFactor": 0.43537916748249317,
+          "executions": 2702,
+          "equity": 495.85175134185744,
+          "quoteBalance": 495.85175134185744,
+          "baseBalance": 0.0
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 2702,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 1122,
+            "takeProfit": 217,
+            "stopLoss": 12
+          },
+          "lastFill": {
+            "orderId": 2702,
+            "t": 1796077080,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "takeProfit",
+            "marketPrice": "59329.8273",
+            "price": 59329.8273,
+            "quantity": 0.008365911751798195,
+            "cost": "496.348099441227373801",
+            "fee": 0.4963480994412274
+          },
+          "netPnL": -9504.148248658214
+        },
+        "gpu": {
+          "fills": 2702,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.00810000000637956
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 1122,
+            "takeProfit": 217,
+            "stopLoss": 12
+          },
+          "lastFill": {
+            "t": 1796077080,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 59329.83
+          },
+          "netPnL": -9504.144287109375
+        },
+        "backtesting": {
+          "fills": 2702,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 2.9103830456733704e-11,
+            "fee": 2.930988785010413e-14,
+            "quantity": 4.3021142204224816e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 1122,
+            "takeProfit": 217,
+            "stopLoss": 12
+          },
+          "lastFill": {
+            "t": 1796077080,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 59329.8273,
+            "quantity": 0.008365911751798205,
+            "fee": 0.496348099441228
+          },
+          "netPnL": -9504.148248658214
+        },
+        "vectorbt": {
+          "fills": 2702,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.950439809661475e-12,
+            "quantity": 2.7408630920433552e-15
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "market": 1122,
+            "takeProfit": 217,
+            "stopLoss": 12
+          },
+          "lastFill": {
+            "t": 1796077080,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 59329.8273,
+            "quantity": 0.008365911751799399,
+            "fee": 0.49634809944129876
+          },
+          "netPnL": -9504.148248658143
+        }
+      }
+    },
+    {
+      "id": 8441999,
+      "params": [
+        5,
+        104,
+        155,
+        24,
+        30
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.6870320679340867,
+          "drawdown": 0.6934609234207572,
+          "trades": 432,
+          "fees": 4934.528114385066,
+          "profitFactor": 0.5238967102858382,
+          "executions": 864,
+          "equity": 3129.6793206591333,
+          "quoteBalance": 3129.6793206591333,
+          "baseBalance": 0
+        },
+        "gpu": {
+          "roi": -0.6870323419570923,
+          "drawdown": 0.6934611797332764,
+          "trades": 432,
+          "fees": 4934.529296875,
+          "profitFactor": 0.523896336555481,
+          "executions": 864,
+          "equity": 3129.676513671875,
+          "quoteBalance": 3129.676513671875,
+          "baseBalance": 0
+        },
+        "backtesting": {
+          "roi": -0.6870320679340856,
+          "drawdown": 0.6934609234207563,
+          "trades": 432,
+          "fees": 4934.528114385064,
+          "profitFactor": 0.5238967102858381,
+          "executions": 864,
+          "equity": 3129.679320659144,
+          "quoteBalance": 3129.679320659144,
+          "baseBalance": 0.0
+        },
+        "vectorbt": {
+          "roi": -0.6870320679340718,
+          "drawdown": 0.6934609234207427,
+          "trades": 432,
+          "fees": 4934.5281143848915,
+          "profitFactor": 0.5238967102858505,
+          "executions": 864,
+          "equity": 3129.6793206592815,
+          "quoteBalance": 3129.6793206592815,
+          "baseBalance": 0.0
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 864,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 24,
+            "takeProfit": 30,
+            "market": 378
+          },
+          "lastFill": {
+            "orderId": 864,
+            "t": 1796038800,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "market",
+            "marketPrice": "59630.6",
+            "price": 59630.6,
+            "quantity": 0.05253698827098713,
+            "cost": "3132.812132791925094547",
+            "fee": 3.132812132791925
+          },
+          "netPnL": -6870.320679340866
+        },
+        "gpu": {
+          "fills": 864,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.006999999997788109
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 24,
+            "takeProfit": 30,
+            "market": 378
+          },
+          "lastFill": {
+            "t": 1796038800,
+            "side": "sell",
+            "reason": "market",
+            "price": 59630.6
+          },
+          "netPnL": -6870.323486328125
+        },
+        "backtesting": {
+          "fills": 864,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 1.4551915228366852e-11,
+            "fee": 1.0658141036401503e-14,
+            "quantity": 1.6653345369377348e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 24,
+            "takeProfit": 30,
+            "market": 378
+          },
+          "lastFill": {
+            "t": 1796038800,
+            "side": "sell",
+            "reason": "market",
+            "price": 59630.6,
+            "quantity": 0.052536988270987274,
+            "fee": 3.132812132791934
+          },
+          "netPnL": -6870.320679340855
+        },
+        "vectorbt": {
+          "fills": 864,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.858069254012662e-12,
+            "quantity": 2.5396351688300456e-15
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 24,
+            "takeProfit": 30,
+            "market": 378
+          },
+          "lastFill": {
+            "t": 1796038800,
+            "side": "sell",
+            "reason": "market",
+            "price": 59630.6,
+            "quantity": 0.05253698827098962,
+            "fee": 3.1328121327920737
+          },
+          "netPnL": -6870.320679340719
+        }
+      }
+    },
+    {
+      "id": 10552499,
+      "params": [
+        15,
+        43,
+        71,
+        24,
+        30
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.5711171435615207,
+          "drawdown": 0.5870208130872799,
+          "trades": 287,
+          "fees": 3902.4914072147567,
+          "profitFactor": 0.5619999266460872,
+          "executions": 574,
+          "equity": 4288.828564384793,
+          "quoteBalance": 4288.828564384793,
+          "baseBalance": 0
+        },
+        "gpu": {
+          "roi": -0.5711172819137573,
+          "drawdown": 0.5870209336280823,
+          "trades": 287,
+          "fees": 3902.49267578125,
+          "profitFactor": 0.5619997978210449,
+          "executions": 574,
+          "equity": 4288.8271484375,
+          "quoteBalance": 4288.8271484375,
+          "baseBalance": 0
+        },
+        "backtesting": {
+          "roi": -0.571117143561519,
+          "drawdown": 0.5870208130872783,
+          "trades": 287,
+          "fees": 3902.4914072147612,
+          "profitFactor": 0.5619999266460891,
+          "executions": 574,
+          "equity": 4288.82856438481,
+          "quoteBalance": 4288.82856438481,
+          "baseBalance": 0.0
+        },
+        "vectorbt": {
+          "roi": -0.5711171435615061,
+          "drawdown": 0.5870208130872661,
+          "trades": 287,
+          "fees": 3902.491407214604,
+          "profitFactor": 0.5619999266460995,
+          "executions": 574,
+          "equity": 4288.8285643849385,
+          "quoteBalance": 4288.8285643849385,
+          "baseBalance": 0.0
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 574,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 29,
+            "market": 234,
+            "stopLoss": 24
+          },
+          "lastFill": {
+            "orderId": 574,
+            "t": 1796034600,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "market",
+            "marketPrice": "59629",
+            "price": 59629.0,
+            "quantity": 0.07199721085496762,
+            "cost": "4293.121686070864153351",
+            "fee": 4.293121686070864
+          },
+          "netPnL": -5711.171435615207
+        },
+        "gpu": {
+          "fills": 574,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.004000000000814907
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 29,
+            "market": 234,
+            "stopLoss": 24
+          },
+          "lastFill": {
+            "t": 1796034600,
+            "side": "sell",
+            "reason": "market",
+            "price": 59629.0
+          },
+          "netPnL": -5711.1728515625
+        },
+        "backtesting": {
+          "fills": 574,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 2.1827872842550278e-11,
+            "fee": 1.9539925233402755e-14,
+            "quantity": 2.7755575615628914e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 29,
+            "market": 234,
+            "stopLoss": 24
+          },
+          "lastFill": {
+            "t": 1796034600,
+            "side": "sell",
+            "reason": "market",
+            "price": 59629.00000000001,
+            "quantity": 0.07199721085496782,
+            "fee": 4.293121686070878
+          },
+          "netPnL": -5711.17143561519
+        },
+        "vectorbt": {
+          "fills": 574,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.872280108727864e-12,
+            "quantity": 2.5118795932144167e-15
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 29,
+            "market": 234,
+            "stopLoss": 24
+          },
+          "lastFill": {
+            "t": 1796034600,
+            "side": "sell",
+            "reason": "market",
+            "price": 59629.0,
+            "quantity": 0.07199721085497005,
+            "fee": 4.293121686071009
+          },
+          "netPnL": -5711.1714356150615
+        }
+      }
+    },
+    {
+      "id": 10552500,
+      "params": [
+        15,
+        43,
+        72,
+        5,
+        10
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.4712289753275153,
+          "drawdown": 0.4866282251779686,
+          "trades": 281,
+          "fees": 4203.573982022466,
+          "profitFactor": 0.4872507964406698,
+          "executions": 562,
+          "equity": 5287.710246724847,
+          "quoteBalance": 5287.710246724847,
+          "baseBalance": 0
+        },
+        "gpu": {
+          "roi": -0.47122922539711,
+          "drawdown": 0.48662838339805603,
+          "trades": 281,
+          "fees": 4203.568359375,
+          "profitFactor": 0.48725035786628723,
+          "executions": 562,
+          "equity": 5287.7080078125,
+          "quoteBalance": 5287.7080078125,
+          "baseBalance": 0
+        },
+        "backtesting": {
+          "roi": -0.47122897532751573,
+          "drawdown": 0.486628225177969,
+          "trades": 281,
+          "fees": 4203.573982022463,
+          "profitFactor": 0.4872507964406696,
+          "executions": 562,
+          "equity": 5287.710246724842,
+          "quoteBalance": 5287.710246724842,
+          "baseBalance": 0.0
+        },
+        "vectorbt": {
+          "roi": -0.47122897532750085,
+          "drawdown": 0.4866282251779548,
+          "trades": 281,
+          "fees": 4203.573982022298,
+          "profitFactor": 0.4872507964406836,
+          "executions": 562,
+          "equity": 5287.7102467249915,
+          "quoteBalance": 5287.7102467249915,
+          "baseBalance": 0.0
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 562,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 73,
+            "stopLoss": 159,
+            "market": 49
+          },
+          "lastFill": {
+            "orderId": 562,
+            "t": 1795980180,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "stopLoss",
+            "marketPrice": "60450.5285",
+            "price": 60450.5285,
+            "quantity": 0.0875592551680474,
+            "cost": "5293.003249974821461699",
+            "fee": 5.293003249974822
+          },
+          "netPnL": -4712.289753275153
+        },
+        "gpu": {
+          "fills": 562,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.005000000004656613
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 73,
+            "stopLoss": 159,
+            "market": 49
+          },
+          "lastFill": {
+            "t": 1795980180,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 60450.53
+          },
+          "netPnL": -4712.2919921875
+        },
+        "backtesting": {
+          "fills": 562,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 2.9103830456733704e-11,
+            "fee": 1.4210854715202004e-14,
+            "quantity": 1.6653345369377348e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 73,
+            "stopLoss": 159,
+            "market": 49
+          },
+          "lastFill": {
+            "t": 1795980180,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 60450.52849999999,
+            "quantity": 0.08755925516804727,
+            "fee": 5.293003249974813
+          },
+          "netPnL": -4712.289753275158
+        },
+        "vectorbt": {
+          "fills": 562,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.9255708139098715e-12,
+            "quantity": 2.4702462297909733e-15
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 73,
+            "stopLoss": 159,
+            "market": 49
+          },
+          "lastFill": {
+            "t": 1795980180,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 60450.5285,
+            "quantity": 0.0875592551680498,
+            "fee": 5.293003249974967
+          },
+          "netPnL": -4712.2897532750085
+        }
+      }
+    },
+    {
+      "id": 16760495,
+      "params": [
+        30,
+        99,
+        126,
+        23,
+        27
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.16584760984840594,
+          "drawdown": 0.31215726976035496,
+          "trades": 89,
+          "fees": 1760.5958664355444,
+          "profitFactor": 0.7962934239417806,
+          "executions": 179,
+          "equity": 8341.52390151594,
+          "quoteBalance": 4.4897e-14,
+          "baseBalance": 0.13992769880304734
+        },
+        "gpu": {
+          "roi": -0.16584855318069458,
+          "drawdown": 0.31215736269950867,
+          "trades": 89,
+          "fees": 1760.5947265625,
+          "profitFactor": 0.7962924242019653,
+          "executions": 179,
+          "equity": 8341.5146484375,
+          "quoteBalance": 0,
+          "baseBalance": 0.13992755115032196
+        },
+        "backtesting": {
+          "roi": -0.1658476098484052,
+          "drawdown": 0.31215726976035457,
+          "trades": 89,
+          "fees": 1760.5958664355437,
+          "profitFactor": 0.7962934239417809,
+          "executions": 179,
+          "equity": 8341.523901515948,
+          "quoteBalance": 9.094947017729282e-12,
+          "baseBalance": 0.1399276988030473
+        },
+        "vectorbt": {
+          "roi": -0.16584760984839686,
+          "drawdown": 0.31215726976035074,
+          "trades": 89,
+          "fees": 1760.5958664354534,
+          "profitFactor": 0.7962934239417897,
+          "executions": 179,
+          "equity": 8341.523901516031,
+          "quoteBalance": 0.0,
+          "baseBalance": 0.13992769880304884
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 179,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 28,
+            "stopLoss": 28,
+            "market": 33
+          },
+          "lastFill": {
+            "orderId": 179,
+            "t": 1796065200,
+            "instrument": "bybit_BTCUSDT",
+            "side": "buy",
+            "reason": "market",
+            "marketPrice": "58283",
+            "price": 58283.0,
+            "quantity": 0.13992769880304734,
+            "cost": "8155.406069338007476107",
+            "fee": 8.155406069338007
+          },
+          "netPnL": -1658.4760984840595
+        },
+        "gpu": {
+          "fills": 179,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.0087000000057742
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 28,
+            "stopLoss": 28,
+            "market": 33
+          },
+          "lastFill": {
+            "t": 1796065200,
+            "side": "buy",
+            "reason": "market",
+            "price": 58283.0
+          },
+          "netPnL": -1658.4853515625
+        },
+        "backtesting": {
+          "fills": 179,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 1.4551915228366852e-11,
+            "fee": 1.0658141036401503e-14,
+            "quantity": 1.1102230246251565e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 28,
+            "stopLoss": 28,
+            "market": 33
+          },
+          "lastFill": {
+            "t": 1796065200,
+            "side": "buy",
+            "reason": "market",
+            "price": 58283.0,
+            "quantity": 0.1399276988030473,
+            "fee": 8.155406069338007
+          },
+          "netPnL": -1658.4760984840523
+        },
+        "vectorbt": {
+          "fills": 179,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.9984014443252818e-12,
+            "quantity": 1.4988010832439613e-15
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "takeProfit": 28,
+            "stopLoss": 28,
+            "market": 33
+          },
+          "lastFill": {
+            "t": 1796065200,
+            "side": "buy",
+            "reason": "market",
+            "price": 58283.0,
+            "quantity": 0.13992769880304884,
+            "fee": 8.155406069337005
+          },
+          "netPnL": -1658.4760984839686
+        }
+      }
+    },
+    {
+      "id": 16884000,
+      "params": [
+        60,
+        5,
+        6,
+        5,
+        10
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.9184643162113793,
+          "drawdown": 0.9196393239919773,
+          "trades": 1115,
+          "fees": 8576.608663219706,
+          "profitFactor": 0.3934064282285072,
+          "executions": 2231,
+          "equity": 815.3568378862076,
+          "quoteBalance": 1.5837e-14,
+          "baseBalance": 0.013677477565941171
+        },
+        "gpu": {
+          "roi": -0.9184643626213074,
+          "drawdown": 0.9196393489837646,
+          "trades": 1115,
+          "fees": 8576.6064453125,
+          "profitFactor": 0.3934062123298645,
+          "executions": 2231,
+          "equity": 815.3565673828125,
+          "quoteBalance": 0,
+          "baseBalance": 0.013677473179996014
+        },
+        "backtesting": {
+          "roi": -0.9184643162113788,
+          "drawdown": 0.9196393239919768,
+          "trades": 1115,
+          "fees": 8576.60866321971,
+          "profitFactor": 0.3934064282285076,
+          "executions": 2231,
+          "equity": 815.3568378862125,
+          "quoteBalance": 7.958078640513122e-13,
+          "baseBalance": 0.013677477565941239
+        },
+        "vectorbt": {
+          "roi": -0.9184643162113694,
+          "drawdown": 0.9196393239919677,
+          "trades": 1115,
+          "fees": 8576.608663219542,
+          "profitFactor": 0.39340642822852273,
+          "executions": 2231,
+          "equity": 815.3568378863059,
+          "quoteBalance": 0.0,
+          "baseBalance": 0.01367747756594282
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 2231,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 388,
+            "takeProfit": 154,
+            "market": 573
+          },
+          "lastFill": {
+            "orderId": 2231,
+            "t": 1796083200,
+            "instrument": "bybit_BTCUSDT",
+            "side": "buy",
+            "reason": "market",
+            "marketPrice": "59613.1",
+            "price": 59613.1,
+            "quantity": 0.013677477565941171,
+            "cost": "815.35683788620762094",
+            "fee": 0.8153568378862076
+          },
+          "netPnL": -9184.643162113793
+        },
+        "gpu": {
+          "fills": 2231,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.005000000004656613
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 388,
+            "takeProfit": 154,
+            "market": 573
+          },
+          "lastFill": {
+            "t": 1796083200,
+            "side": "buy",
+            "reason": "market",
+            "price": 59613.1
+          },
+          "netPnL": -9184.643432617188
+        },
+        "backtesting": {
+          "fills": 2231,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 2.9103830456733704e-11,
+            "fee": 1.9539925233402755e-14,
+            "quantity": 2.220446049250313e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 388,
+            "takeProfit": 154,
+            "market": 573
+          },
+          "lastFill": {
+            "t": 1796083200,
+            "side": "buy",
+            "reason": "market",
+            "price": 59613.100000000006,
+            "quantity": 0.013677477565941239,
+            "fee": 0.8153568378862117
+          },
+          "netPnL": -9184.643162113787
+        },
+        "vectorbt": {
+          "fills": 2231,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.971756091734278e-12,
+            "quantity": 2.831068712794149e-15
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 388,
+            "takeProfit": 154,
+            "market": 573
+          },
+          "lastFill": {
+            "t": 1796083200,
+            "side": "buy",
+            "reason": "market",
+            "price": 59613.1,
+            "quantity": 0.01367747756594282,
+            "fee": 0.8153568378862701
+          },
+          "netPnL": -9184.643162113694
+        }
+      }
+    },
+    {
+      "id": 19831181,
+      "params": [
+        60,
+        62,
+        126,
+        6,
+        30
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.18355104330764171,
+          "drawdown": 0.18484031540024312,
+          "trades": 40,
+          "fees": 719.9936484146895,
+          "profitFactor": 0.29279809053113537,
+          "executions": 80,
+          "equity": 8164.489566923583,
+          "quoteBalance": 8164.489566923583,
+          "baseBalance": 0
+        },
+        "gpu": {
+          "roi": -0.18355046212673187,
+          "drawdown": 0.1848396509885788,
+          "trades": 40,
+          "fees": 719.993896484375,
+          "profitFactor": 0.2927984595298767,
+          "executions": 80,
+          "equity": 8164.49560546875,
+          "quoteBalance": 8164.49560546875,
+          "baseBalance": 0
+        },
+        "backtesting": {
+          "roi": -0.18355104330764194,
+          "drawdown": 0.18484031540024357,
+          "trades": 40,
+          "fees": 719.9936484146886,
+          "profitFactor": 0.29279809053113404,
+          "executions": 80,
+          "equity": 8164.48956692358,
+          "quoteBalance": 8164.48956692358,
+          "baseBalance": 0.0
+        },
+        "vectorbt": {
+          "roi": -0.18355104330764038,
+          "drawdown": 0.18484031540024193,
+          "trades": 40,
+          "fees": 719.9936484146501,
+          "profitFactor": 0.29279809053113764,
+          "executions": 80,
+          "equity": 8164.489566923597,
+          "quoteBalance": 8164.489566923597,
+          "baseBalance": 0.0
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 80,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 36,
+            "market": 1,
+            "takeProfit": 3
+          },
+          "lastFill": {
+            "orderId": 80,
+            "t": 1795844820,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "stopLoss",
+            "marketPrice": "59667.832",
+            "price": 59667.832,
+            "quantity": 0.13696931755711747,
+            "cost": "8172.662229152735663892",
+            "fee": 8.172662229152735
+          },
+          "netPnL": -1835.510433076417
+        },
+        "gpu": {
+          "fills": 80,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.0063999999983934686
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 36,
+            "market": 1,
+            "takeProfit": 3
+          },
+          "lastFill": {
+            "t": 1795844820,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 59667.835
+          },
+          "netPnL": -1835.50439453125
+        },
+        "backtesting": {
+          "fills": 80,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 2.9103830456733704e-11,
+            "fee": 1.5987211554602254e-14,
+            "quantity": 2.220446049250313e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 36,
+            "market": 1,
+            "takeProfit": 3
+          },
+          "lastFill": {
+            "t": 1795844820,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 59667.831999999995,
+            "quantity": 0.13696931755711733,
+            "fee": 8.172662229152726
+          },
+          "netPnL": -1835.5104330764198
+        },
+        "vectorbt": {
+          "fills": 80,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.9522161665008753e-12,
+            "quantity": 2.498001805406602e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 36,
+            "market": 1,
+            "takeProfit": 3
+          },
+          "lastFill": {
+            "t": 1795844820,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 59667.832,
+            "quantity": 0.1369693175571177,
+            "fee": 8.172662229152749
+          },
+          "netPnL": -1835.5104330764034
+        }
+      }
+    },
+    {
+      "id": 21104999,
+      "params": [
+        60,
+        104,
+        155,
+        24,
+        30
+      ],
+      "metrics": {
+        "ts": {
+          "roi": -0.04331722567168666,
+          "drawdown": 0.13213221918315543,
+          "trades": 35,
+          "fees": 724.4880247538597,
+          "profitFactor": 0.9025907823701985,
+          "executions": 70,
+          "equity": 9566.827743283133,
+          "quoteBalance": 9566.827743283133,
+          "baseBalance": 0
+        },
+        "gpu": {
+          "roi": -0.043317798525094986,
+          "drawdown": 0.13213226199150085,
+          "trades": 35,
+          "fees": 724.48779296875,
+          "profitFactor": 0.9025905132293701,
+          "executions": 70,
+          "equity": 9566.822265625,
+          "quoteBalance": 9566.822265625,
+          "baseBalance": 0
+        },
+        "backtesting": {
+          "roi": -0.043317225671686166,
+          "drawdown": 0.13213221918315554,
+          "trades": 35,
+          "fees": 724.4880247538595,
+          "profitFactor": 0.9025907823702001,
+          "executions": 70,
+          "equity": 9566.827743283138,
+          "quoteBalance": 9566.827743283138,
+          "baseBalance": 0.0
+        },
+        "vectorbt": {
+          "roi": -0.04331722567168361,
+          "drawdown": 0.13213221918315396,
+          "trades": 35,
+          "fees": 724.4880247538201,
+          "profitFactor": 0.9025907823702054,
+          "executions": 70,
+          "equity": 9566.827743283164,
+          "quoteBalance": 9566.827743283164,
+          "baseBalance": 0.0
+        }
+      },
+      "comparison": {
+        "ts": {
+          "fills": 70,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 0,
+            "quantity": 0
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 14,
+            "takeProfit": 14,
+            "market": 7
+          },
+          "lastFill": {
+            "orderId": 70,
+            "t": 1796050440,
+            "instrument": "bybit_BTCUSDT",
+            "side": "sell",
+            "reason": "stopLoss",
+            "marketPrice": "58754.3216",
+            "price": 58754.3216,
+            "quantity": 0.162990634333706,
+            "cost": "9576.40414743056392634",
+            "fee": 9.576404147430564
+          },
+          "netPnL": -433.1722567168672
+        },
+        "gpu": {
+          "fills": 70,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0.0060000000084983185
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 14,
+            "takeProfit": 14,
+            "market": 7
+          },
+          "lastFill": {
+            "t": 1796050440,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 58754.32
+          },
+          "netPnL": -433.177734375
+        },
+        "backtesting": {
+          "fills": 70,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 1.4551915228366852e-11,
+            "fee": 8.881784197001252e-15,
+            "quantity": 1.1102230246251565e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 14,
+            "takeProfit": 14,
+            "market": 7
+          },
+          "lastFill": {
+            "t": 1796050440,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 58754.3216,
+            "quantity": 0.16299063433370592,
+            "fee": 9.57640414743056
+          },
+          "netPnL": -433.17225671686174
+        },
+        "vectorbt": {
+          "fills": 70,
+          "firstTraceMismatch": null,
+          "maxAbsoluteErrorBeforeFirstMismatch": {
+            "price": 0,
+            "fee": 1.9735324485736783e-12,
+            "quantity": 4.996003610813204e-16
+          },
+          "metricMismatches": [],
+          "reasons": {
+            "stopLoss": 14,
+            "takeProfit": 14,
+            "market": 7
+          },
+          "lastFill": {
+            "t": 1796050440,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 58754.3216,
+            "quantity": 0.1629906343337065,
+            "fee": 9.576404147430594
+          },
+          "netPnL": -433.1722567168363
+        }
+      }
+    }
+  ],
+  "gpuFloat32AuditId0": [
+    {
+      "t": 1787851440,
+      "signal": 2,
+      "buy": 0.0,
+      "sell": 80723.4,
+      "sellReason": 1
+    },
+    {
+      "t": 1787851800,
+      "signal": 2,
+      "buy": 0.0,
+      "sell": 80716.1,
+      "sellReason": 1
+    },
+    {
+      "t": 1787851980,
+      "signal": 1,
+      "buy": 0.0,
+      "sell": 0.0,
+      "sellReason": 0
+    }
+  ]
+}

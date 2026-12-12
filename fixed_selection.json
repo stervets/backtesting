@@ -1,0 +1,10 @@
+{
+  "description": "Same 256 protection settings for SMA 5/6 in each TF. Half-open ID ranges.",
+  "ranges": {
+    "1": [0, 256],
+    "5": [4221000, 4221256],
+    "15": [8442000, 8442256],
+    "30": [12663000, 12663256],
+    "60": [16884000, 16884256]
+  }
+}

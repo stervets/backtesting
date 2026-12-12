@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/*
+!data/.gitkeep
+results/raw/
+*.zip

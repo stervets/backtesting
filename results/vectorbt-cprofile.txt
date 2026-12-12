@@ -1,0 +1,46 @@
+         5282387 function calls (5280328 primitive calls) in 4.619 seconds
+
+   Ordered by: cumulative time
+   List reduced from 409 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.007    0.007    4.619    4.619 historical-python-adapter.py:195(vectorbt)
+       10    0.000    0.000    2.643    0.264 site-packages/vectorbt/base/array_wrapper.py:536(wrap)
+       10    0.086    0.009    2.642    0.264 site-packages/vectorbt/base/array_wrapper.py:581(_wrap)
+     43/7    0.000    0.000    2.529    0.361 site-packages/vectorbt/utils/decorators.py:414(wrapper)
+     22/7    0.005    0.000    2.529    0.361 site-packages/vectorbt/utils/decorators.py:416(partial_func)
+    91/56    0.000    0.000    2.503    0.045 {built-in method numpy.asarray}
+       20    0.000    0.000    2.501    0.125 site-packages/vectorbt/utils/checks.py:523(assert_shape_equal)
+       50    0.000    0.000    2.501    0.050 site-packages/vectorbt/utils/checks.py:52(_to_any_array)
+       20    0.000    0.000    2.500    0.125 site-packages/pandas/core/indexes/base.py:943(__array__)
+       10    0.000    0.000    2.500    0.250 site-packages/pandas/core/arrays/datetimes.py:671(__array__)
+       10    0.370    0.037    2.500    0.250 site-packages/pandas/core/arrays/datetimelike.py:343(__array__)
+        1    1.809    1.809    2.054    2.054 site-packages/vectorbt/portfolio/base.py:3307(from_order_func)
+        1    0.000    0.000    1.920    1.920 site-packages/vectorbt/portfolio/base.py:4547(value)
+  5256010    0.247    0.000    1.825    0.000 site-packages/pandas/core/arrays/datetimelike.py:1833(__iter__)
+      530    1.577    0.003    1.578    0.003 site-packages/pandas/core/arrays/datetimes.py:678(_iter_convert_chunk)
+        1    0.005    0.005    1.061    1.061 site-packages/vectorbt/portfolio/base.py:4487(asset_value)
+        2    0.000    0.000    0.878    0.439 site-packages/vectorbt/portfolio/base.py:4446(cash)
+        2    0.000    0.000    0.827    0.413 site-packages/vectorbt/portfolio/base.py:4332(assets)
+       38    0.368    0.010    0.369    0.010 {built-in method numpy.array}
+        1    0.000    0.000    0.313    0.313 site-packages/vectorbt/portfolio/base.py:4314(asset_flow)
+        1    0.000    0.000    0.257    0.257 site-packages/vectorbt/portfolio/base.py:4198(get_filled_close)
+        1    0.000    0.000    0.251    0.251 site-packages/vectorbt/portfolio/base.py:4390(cash_flow)
+        1    0.000    0.000    0.243    0.243 site-packages/vectorbt/portfolio/base.py:1536(__init__)
+        1    0.000    0.000    0.238    0.238 site-packages/vectorbt/base/array_wrapper.py:707(dummy)
+       12    0.000    0.000    0.064    0.005 site-packages/pandas/core/frame.py:466(__init__)
+       12    0.000    0.000    0.064    0.005 site-packages/pandas/core/internals/construction.py:196(ndarray_to_mgr)
+        2    0.025    0.013    0.025    0.013 site-packages/vectorbt/portfolio/dispatch.py:1350(assets)
+        2    0.025    0.012    0.025    0.012 site-packages/vectorbt/portfolio/dispatch.py:1509(cash)
+        8    0.011    0.001    0.024    0.003 historical-python-adapter.py:131(metrics)
+        2    0.000    0.000    0.023    0.011 site-packages/pandas/core/generic.py:7191(_pad_or_backfill)
+        2    0.000    0.000    0.023    0.011 site-packages/pandas/core/internals/managers.py:554(pad_or_backfill)
+        2    0.000    0.000    0.023    0.011 site-packages/pandas/core/internals/managers.py:410(apply)
+        2    0.000    0.000    0.023    0.011 site-packages/pandas/core/internals/blocks.py:1478(pad_or_backfill)
+        2    0.000    0.000    0.023    0.011 site-packages/pandas/core/arrays/numpy_.py:356(_pad_or_backfill)
+        2    0.000    0.000    0.016    0.008 site-packages/pandas/core/missing.py:855(pad_or_backfill_inplace)
+        2    0.000    0.000    0.016    0.008 site-packages/pandas/core/missing.py:915(new_func)
+        8    0.012    0.002    0.012    0.002 {method 'accumulate' of 'numpy.ufunc' objects}
+        1    0.000    0.000    0.012    0.012 site-packages/pandas/core/generic.py:7473(ffill)
+        1    0.000    0.000    0.011    0.011 site-packages/pandas/core/generic.py:7575(bfill)
+        1    0.010    0.010    0.010    0.010 site-packages/vectorbt/portfolio/dispatch.py:1385(cash_flow)

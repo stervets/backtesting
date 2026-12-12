@@ -1,0 +1,11 @@
+{
+  "rows": 525600,
+  "bytes": 29433600,
+  "start": 1764547200,
+  "endExclusive": 1796083200,
+  "gaps": 0,
+  "duplicates": 0,
+  "sha256": "3f8972c0ccfed7757613fd03bdee13f6029997760facb604c08e6e94198b57d4",
+  "ohlcCentsSha256": "5f439121e95d8a046843bc129f66851cc6ef65e37ddc0c3c0fca92badbfe56c0",
+  "matches": true
+}

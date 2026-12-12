@@ -1,0 +1,2931 @@
+{
+  "protection": {
+    "backtesting": {
+      "previousFixture": {
+        "fills": [
+          {
+            "t": 1764547680,
+            "side": "buy",
+            "reason": "market",
+            "price": 101.0,
+            "quantity": 98.91099000009882,
+            "fee": 9.990009990009982
+          },
+          {
+            "t": 1764547740,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 100.495,
+            "quantity": 98.91099000009882,
+            "fee": 9.940059940059932
+          },
+          {
+            "t": 1764547860,
+            "side": "buy",
+            "reason": "market",
+            "price": 99.0,
+            "quantity": 100.2040371761559,
+            "fee": 9.920199680439433
+          },
+          {
+            "t": 1764547920,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 99.99,
+            "quantity": 100.2040371761559,
+            "fee": 10.019401677243827
+          }
+        ],
+        "metrics": {
+          "roi": 0.0009382275566591769,
+          "drawdown": 0.00798003195605579,
+          "trades": 2,
+          "fees": 39.86967128775317,
+          "profitFactor": 1.1342624423467849,
+          "executions": 4,
+          "equity": 10009.382275566591,
+          "quoteBalance": 10009.382275566591,
+          "baseBalance": 0.0
+        },
+        "minuteEquity": [
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          9990.00999000999,
+          9930.11988011988,
+          9930.11988011988,
+          9920.199680439442,
+          10009.382275566591
+        ]
+      },
+      "scenarios": {
+        "gap_down_and_reentry": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.90009990009979,
+              "fee": 9.99000999000998
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "stopLoss",
+              "price": 98.0,
+              "quantity": 99.90009990009979,
+              "fee": 9.79020979020978
+            },
+            {
+              "t": 1764547380,
+              "side": "buy",
+              "reason": "market",
+              "price": 101.0,
+              "quantity": 96.73909833156519,
+              "fee": 9.770648931488084
+            },
+            {
+              "t": 1764547440,
+              "side": "sell",
+              "reason": "stopLoss",
+              "price": 100.0,
+              "quantity": 96.73909833156519,
+              "fee": 9.673909833156518
+            }
+          ],
+          "metrics": {
+            "roi": -0.0335764076676629,
+            "drawdown": 0.0335764076676629,
+            "trades": 2,
+            "fees": 39.224778544864364,
+            "profitFactor": 0.0,
+            "executions": 4,
+            "equity": 9664.235923323371,
+            "quoteBalance": 9664.235923323371,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            9770.648931488093,
+            9664.235923323371
+          ]
+        },
+        "gap_up_before_intrabar_sl": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.90009990009979,
+              "fee": 9.99000999000998
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "takeProfit",
+              "price": 102.0,
+              "quantity": 99.90009990009979,
+              "fee": 10.189810189810178
+            }
+          ],
+          "metrics": {
+            "roi": 0.01796203796203799,
+            "drawdown": 0.0009990009990009639,
+            "trades": 1,
+            "fees": 20.17982017982016,
+            "profitFactor": "Infinity",
+            "executions": 2,
+            "equity": 10179.620379620379,
+            "quoteBalance": 10179.620379620379,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            10179.620379620379
+          ]
+        },
+        "sl_before_tp": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.90009990009979,
+              "fee": 9.99000999000998
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "stopLoss",
+              "price": 99.5,
+              "quantity": 99.90009990009979,
+              "fee": 9.94005994005993
+            }
+          ],
+          "metrics": {
+            "roi": -0.006988011988012133,
+            "drawdown": 0.006988011988012113,
+            "trades": 1,
+            "fees": 19.930069930069912,
+            "profitFactor": 0.0,
+            "executions": 2,
+            "equity": 9930.119880119879,
+            "quoteBalance": 9930.119880119879,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            9930.119880119879
+          ]
+        },
+        "take_at_exact_cent": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 91.0,
+              "quantity": 109.78032956054923,
+              "fee": 9.99000999000998
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "takeProfit",
+              "price": 91.91,
+              "quantity": 109.78032956054923,
+              "fee": 10.089910089910079
+            }
+          ],
+          "metrics": {
+            "roi": 0.007982017982017808,
+            "drawdown": 0.0009990009990009639,
+            "trades": 1,
+            "fees": 20.07992007992006,
+            "profitFactor": "Infinity",
+            "executions": 2,
+            "equity": 10079.820179820179,
+            "quoteBalance": 10079.820179820179,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            10079.820179820179
+          ],
+          "legacyFills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 91.0,
+              "quantity": 109.78032956054923,
+              "fee": 9.990009990009982
+            }
+          ]
+        },
+        "close_then_sell_on_final_close": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.90009990009979,
+              "fee": 9.99000999000998
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "market",
+              "price": 100.5,
+              "quantity": 99.90009990009979,
+              "fee": 10.039960039960029
+            }
+          ],
+          "metrics": {
+            "roi": 0.002992007992007828,
+            "drawdown": 0.0009990009990009639,
+            "trades": 1,
+            "fees": 20.02997002997001,
+            "profitFactor": "Infinity",
+            "executions": 2,
+            "equity": 10029.920079920079,
+            "quoteBalance": 10029.920079920079,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            10029.920079920079
+          ]
+        },
+        "entry_on_final_close": {
+          "fills": [
+            {
+              "t": 1764547380,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.90009990009979,
+              "fee": 9.99000999000998
+            }
+          ],
+          "metrics": {
+            "roi": -0.0009990009990009652,
+            "drawdown": 0.0009990009990009639,
+            "trades": 0,
+            "fees": 9.99000999000998,
+            "profitFactor": 0.0,
+            "executions": 1,
+            "equity": 9990.00999000999,
+            "quoteBalance": 1.0913936421275139e-11,
+            "baseBalance": 99.90009990009979
+          },
+          "minuteEquity": [
+            10000.0,
+            10000.0,
+            9990.00999000999
+          ]
+        }
+      }
+    },
+    "vectorbt": {
+      "previousFixture": {
+        "fills": [
+          {
+            "t": 1764547680,
+            "side": "buy",
+            "reason": "market",
+            "price": 101.0,
+            "quantity": 98.91099000009892,
+            "fee": 9.99000999000964
+          },
+          {
+            "t": 1764547740,
+            "side": "sell",
+            "reason": "stopLoss",
+            "price": 100.495,
+            "quantity": 98.91099000009892,
+            "fee": 9.940059940059943
+          },
+          {
+            "t": 1764547860,
+            "side": "buy",
+            "reason": "market",
+            "price": 99.0,
+            "quantity": 100.20403717615599,
+            "fee": 9.9201996804386
+          },
+          {
+            "t": 1764547920,
+            "side": "sell",
+            "reason": "takeProfit",
+            "price": 99.99,
+            "quantity": 100.20403717615599,
+            "fee": 10.019401677243838
+          }
+        ],
+        "metrics": {
+          "roi": 0.0009382275566593989,
+          "drawdown": 0.007980031956055608,
+          "trades": 2,
+          "fees": 39.86967128775202,
+          "profitFactor": 1.1342624423468224,
+          "executions": 4,
+          "equity": 10009.382275566593,
+          "quoteBalance": 10009.382275566593,
+          "baseBalance": 0.0
+        },
+        "minuteEquity": [
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          10000.0,
+          9990.00999000999,
+          9930.119880119883,
+          9930.119880119883,
+          9920.199680439444,
+          10009.382275566593
+        ]
+      },
+      "scenarios": {
+        "gap_down_and_reentry": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.9000999000999,
+              "fee": 9.99000999000964
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "stopLoss",
+              "price": 98.0,
+              "quantity": 99.9000999000999,
+              "fee": 9.79020979020979
+            },
+            {
+              "t": 1764547380,
+              "side": "buy",
+              "reason": "market",
+              "price": 101.0,
+              "quantity": 96.73909833156527,
+              "fee": 9.770648931487813
+            },
+            {
+              "t": 1764547440,
+              "side": "sell",
+              "reason": "stopLoss",
+              "price": 100.0,
+              "quantity": 96.73909833156527,
+              "fee": 9.673909833156527
+            }
+          ],
+          "metrics": {
+            "roi": -0.0335764076676629,
+            "drawdown": 0.0335764076676629,
+            "trades": 2,
+            "fees": 39.22477854486377,
+            "profitFactor": 0.0,
+            "executions": 4,
+            "equity": 9664.235923323371,
+            "quoteBalance": 9664.235923323371,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            9770.648931488093,
+            9664.235923323371
+          ]
+        },
+        "gap_up_before_intrabar_sl": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.9000999000999,
+              "fee": 9.99000999000964
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "takeProfit",
+              "price": 102.0,
+              "quantity": 99.9000999000999,
+              "fee": 10.18981018981019
+            }
+          ],
+          "metrics": {
+            "roi": 0.01796203796203799,
+            "drawdown": 0.0009990009990009639,
+            "trades": 1,
+            "fees": 20.179820179819828,
+            "profitFactor": "Infinity",
+            "executions": 2,
+            "equity": 10179.62037962038,
+            "quoteBalance": 10179.62037962038,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            10179.62037962038
+          ]
+        },
+        "sl_before_tp": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.9000999000999,
+              "fee": 9.99000999000964
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "stopLoss",
+              "price": 99.5,
+              "quantity": 99.9000999000999,
+              "fee": 9.94005994005994
+            }
+          ],
+          "metrics": {
+            "roi": -0.006988011988011911,
+            "drawdown": 0.006988011988011931,
+            "trades": 1,
+            "fees": 19.93006993006958,
+            "profitFactor": 0.0,
+            "executions": 2,
+            "equity": 9930.11988011988,
+            "quoteBalance": 9930.11988011988,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            9930.11988011988
+          ]
+        },
+        "take_at_exact_cent": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 91.0,
+              "quantity": 109.78032956054935,
+              "fee": 9.99000999000964
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "takeProfit",
+              "price": 91.91,
+              "quantity": 109.78032956054935,
+              "fee": 10.08991008991009
+            }
+          ],
+          "metrics": {
+            "roi": 0.00798201798201803,
+            "drawdown": 0.0009990009990009639,
+            "trades": 1,
+            "fees": 20.07992007991973,
+            "profitFactor": "Infinity",
+            "executions": 2,
+            "equity": 10079.82017982018,
+            "quoteBalance": 10079.82017982018,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            10079.82017982018
+          ]
+        },
+        "close_then_sell_on_final_close": {
+          "fills": [
+            {
+              "t": 1764547320,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.9000999000999,
+              "fee": 9.99000999000964
+            },
+            {
+              "t": 1764547380,
+              "side": "sell",
+              "reason": "market",
+              "price": 100.5,
+              "quantity": 99.9000999000999,
+              "fee": 10.039960039960041
+            }
+          ],
+          "metrics": {
+            "roi": 0.00299200799200805,
+            "drawdown": 0.0009990009990009639,
+            "trades": 1,
+            "fees": 20.029970029969682,
+            "profitFactor": "Infinity",
+            "executions": 2,
+            "equity": 10029.92007992008,
+            "quoteBalance": 10029.92007992008,
+            "baseBalance": 0.0
+          },
+          "minuteEquity": [
+            10000.0,
+            9990.00999000999,
+            10029.92007992008
+          ]
+        },
+        "entry_on_final_close": {
+          "fills": [
+            {
+              "t": 1764547380,
+              "side": "buy",
+              "reason": "market",
+              "price": 100.0,
+              "quantity": 99.9000999000999,
+              "fee": 9.99000999000964
+            }
+          ],
+          "metrics": {
+            "roi": -0.0009990009990009652,
+            "drawdown": 0.0009990009990009639,
+            "trades": 0,
+            "fees": 9.99000999000964,
+            "profitFactor": 0.0,
+            "executions": 1,
+            "equity": 9990.00999000999,
+            "quoteBalance": 0.0,
+            "baseBalance": 99.9000999000999
+          },
+          "minuteEquity": [
+            10000.0,
+            10000.0,
+            9990.00999000999
+          ]
+        }
+      }
+    }
+  },
+  "controls": [
+    {
+      "id": 0,
+      "params": [
+        1,
+        5,
+        6,
+        5,
+        10
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -1.0,
+            "drawdown": 1.0,
+            "trades": 20099,
+            "fees": 10033.91821661868,
+            "profitFactor": 0.05524535335759016,
+            "executions": 40198,
+            "equity": 5.574464329919874e-14,
+            "quoteBalance": 5.574464329919874e-14,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -1.0,
+            "drawdown": 1.0,
+            "trades": 20103,
+            "fees": 10033.918216618678,
+            "profitFactor": 0.05524535335759022,
+            "executions": 40206,
+            "equity": 5.569669694810032e-14,
+            "quoteBalance": 5.569669694810032e-14,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "203b6d6b4a498d1c209f948603c6ce0df7fc64d0a39cdb2c6d224390af97209d",
+            "fillsSha256": "956e3a052e0faf4a1a9695ed8bc256ab62bad18e8e9849ac09d50fd88b3e3bf0"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 3.503746921000129,
+              "simulationSeconds": 3.3653060180004104,
+              "collectionSeconds": 0.13723929800107726
+            },
+            "legacy": {
+              "wallSeconds": 3.370474833998742,
+              "simulationSeconds": 3.22780100700038,
+              "collectionSeconds": 0.14209392500015383
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                40206,
+                40198
+              ],
+              "mismatches": 218,
+              "first": {
+                "index": 39972,
+                "fields": [
+                  "t",
+                  "price"
+                ],
+                "before": {
+                  "t": 1774129800,
+                  "side": "buy",
+                  "reason": "market",
+                  "price": 70336.5,
+                  "quantity": 1e-18,
+                  "fee": 7.03365e-17
+                },
+                "after": {
+                  "t": 1774129200,
+                  "side": "buy",
+                  "reason": "market",
+                  "price": 70358.8,
+                  "quantity": 1e-18,
+                  "fee": 7.03588e-17
+                }
+              },
+              "maxAbsoluteDifferences": {
+                "price": 1567.0614999999962,
+                "fee": 5.329070518200751e-15,
+                "quantity": 4.163336342344337e-17
+              }
+            },
+            "metrics": {
+              "trades": [
+                20103,
+                20099
+              ],
+              "fees": [
+                10033.918216618678,
+                10033.91821661868
+              ],
+              "profitFactor": [
+                0.05524535335759022,
+                0.05524535335759016
+              ],
+              "executions": [
+                40206,
+                40198
+              ],
+              "equity": [
+                5.569669694810032e-14,
+                5.574464329919874e-14
+              ],
+              "quoteBalance": [
+                5.569669694810032e-14,
+                5.574464329919874e-14
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 3.637978807091713e-12,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {
+              "trades": [
+                20095,
+                20099
+              ],
+              "executions": [
+                40190,
+                40198
+              ]
+            },
+            "gpu": {
+              "trades": [
+                48226,
+                20099
+              ],
+              "fees": [
+                10033.5771484375,
+                10033.91821661868
+              ],
+              "executions": [
+                96452,
+                40198
+              ]
+            },
+            "backtesting": {
+              "trades": [
+                20103,
+                20099
+              ],
+              "executions": [
+                40206,
+                40198
+              ]
+            },
+            "vectorbt": {
+              "trades": [
+                12844,
+                20099
+              ],
+              "executions": [
+                25689,
+                40198
+              ]
+            }
+          },
+          "legacyFillFingerprint": {
+            "executions": 40206,
+            "sha256": "2bdeb22ada023eaa5ce4796acb6b3c208a2a0bebe91e04e5744e092aafdc569d"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -1.0,
+            "drawdown": 1.0,
+            "trades": 12844,
+            "fees": 10033.918216552504,
+            "profitFactor": 0.05524535335762182,
+            "executions": 25689,
+            "equity": 0.0,
+            "quoteBalance": 0.0,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -1.0,
+            "drawdown": 1.0,
+            "trades": 12844,
+            "fees": 10033.918216552504,
+            "profitFactor": 0.05524535335762182,
+            "executions": 25689,
+            "equity": 0.0,
+            "quoteBalance": 0.0,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "dba16d163bf3d1ce639d569681df880091e098ca09d70294403dcbbc4d4fde71",
+            "fillsSha256": "f07eb8d8ba7abb39fb9f2cab7587a3e87e5db318ff3f13f73338cad5cc2af8e1"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.11935735100087186,
+              "simulationSeconds": 0.020597235999957775,
+              "collectionSeconds": 0.09794049899937818
+            },
+            "legacy": {
+              "wallSeconds": 2.625239278999288,
+              "simulationSeconds": 0.6128724390000571,
+              "collectionSeconds": 2.011847994999698
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                25689,
+                25689
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {
+              "trades": [
+                20095,
+                12844
+              ],
+              "executions": [
+                40190,
+                25689
+              ]
+            },
+            "gpu": {
+              "trades": [
+                48226,
+                12844
+              ],
+              "fees": [
+                10033.5771484375,
+                10033.918216552504
+              ],
+              "executions": [
+                96452,
+                25689
+              ]
+            },
+            "backtesting": {
+              "trades": [
+                20103,
+                12844
+              ],
+              "executions": [
+                40206,
+                25689
+              ]
+            },
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 25689,
+            "sha256": "89d0da952b635230644fcb45e371bfe84e8038ffedd0e951e53af1e5d8da6e52"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            40198,
+            25689
+          ],
+          "mismatches": 14509,
+          "first": {
+            "index": 25689,
+            "fields": [
+              "length"
+            ],
+            "before": {
+              "t": 1770751440,
+              "side": "sell",
+              "reason": "market",
+              "price": 68825.1,
+              "quantity": 9.97766e-13,
+              "fee": 6.867134472660002e-11
+            },
+            "after": null
+          },
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.8456347561368602e-12,
+            "quantity": 2.4771851236948805e-15
+          }
+        },
+        "metrics": {
+          "trades": [
+            20099,
+            12844
+          ],
+          "executions": [
+            40198,
+            25689
+          ]
+        },
+        "maxMinuteEquityAbsoluteDifference": 6.86983281340806e-08,
+        "firstMinuteEquityMismatch": 103402,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 353605,
+      "params": [
+        1,
+        10,
+        112,
+        23,
+        17
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.9999207503759865,
+            "drawdown": 0.9999227490609216,
+            "trades": 4564,
+            "fees": 9465.49047055079,
+            "profitFactor": 0.27264966114637657,
+            "executions": 9128,
+            "equity": 0.792496240135031,
+            "quoteBalance": 0.792496240135031,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.9999207503759865,
+            "drawdown": 0.9999227490609216,
+            "trades": 4564,
+            "fees": 9465.490470550792,
+            "profitFactor": 0.2726496611463767,
+            "executions": 9128,
+            "equity": 0.7924962401350321,
+            "quoteBalance": 0.7924962401350321,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "34f3233440b1cef02689392aecd882c4d6bc6577887c72638d5fa3a4402ffbca",
+            "fillsSha256": "cfb45326c1ac32ba8f29ec339213784d39e7d6a428335d38a79edb3a4b8da399"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.51418312900023,
+              "simulationSeconds": 2.488065949000884,
+              "collectionSeconds": 0.026007406999269733
+            },
+            "legacy": {
+              "wallSeconds": 2.5817691829997784,
+              "simulationSeconds": 2.5234686700005113,
+              "collectionSeconds": 0.058132015999945
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                9128,
+                9128
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 1.4551915228366852e-11,
+                "fee": 7.105427357601002e-15,
+                "quantity": 6.938893903907228e-17
+              }
+            },
+            "metrics": {
+              "fees": [
+                9465.490470550792,
+                9465.49047055079
+              ],
+              "profitFactor": [
+                0.2726496611463767,
+                0.27264966114637657
+              ],
+              "equity": [
+                0.7924962401350321,
+                0.792496240135031
+              ],
+              "quoteBalance": [
+                0.7924962401350321,
+                0.792496240135031
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 5.4569682106375694e-12,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 9128,
+            "sha256": "f37a415723f13b69b50b25ac1556b8b357568963e09c3cfa7e936295b6596acc"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -0.9999207503759865,
+            "drawdown": 0.9999227490609216,
+            "trades": 4564,
+            "fees": 9465.490470550762,
+            "profitFactor": 0.2726496611463903,
+            "executions": 9128,
+            "equity": 0.7924962401353883,
+            "quoteBalance": 0.7924962401353883,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.9999207503759865,
+            "drawdown": 0.9999227490609216,
+            "trades": 4564,
+            "fees": 9465.490470550762,
+            "profitFactor": 0.2726496611463903,
+            "executions": 9128,
+            "equity": 0.7924962401353883,
+            "quoteBalance": 0.7924962401353883,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "dac73eebfe2377eae1dc297688bd47ce1eca08a5ed1c3efb571aa089f359b927",
+            "fillsSha256": "e8de921765e2a3873a5d3ed49bf0bf9888ed0d27d1aa92d64c96792ed246e532"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.06123677399955341,
+              "simulationSeconds": 0.016123598001286155,
+              "collectionSeconds": 0.044592179998289794
+            },
+            "legacy": {
+              "wallSeconds": 2.352885112999502,
+              "simulationSeconds": 0.5483547919993725,
+              "collectionSeconds": 1.8043466580002132
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                9128,
+                9128
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 9128,
+            "sha256": "f37a415723f13b69b50b25ac1556b8b357568963e09c3cfa7e936295b6596acc"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            9128,
+            9128
+          ],
+          "mismatches": 0,
+          "first": null,
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.9451107391432743e-12,
+            "quantity": 2.1510571102112408e-15
+          }
+        },
+        "metrics": {},
+        "maxMinuteEquityAbsoluteDifference": 1.8917489796876907e-10,
+        "firstMinuteEquityMismatch": null,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 4221000,
+      "params": [
+        5,
+        5,
+        6,
+        5,
+        10
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.9999999999983741,
+            "drawdown": 0.9999999999983944,
+            "trades": 13157,
+            "fees": 9580.48869038541,
+            "profitFactor": 0.11822811066462272,
+            "executions": 26315,
+            "equity": 1.625909313720906e-08,
+            "quoteBalance": 3.740390905904746e-14,
+            "baseBalance": 2.72743e-13
+          },
+          "legacyMetrics": {
+            "roi": -0.9999999999983741,
+            "drawdown": 0.9999999999983944,
+            "trades": 13157,
+            "fees": 9580.488690385411,
+            "profitFactor": 0.11822811066462274,
+            "executions": 26315,
+            "equity": 1.625909311681746e-08,
+            "quoteBalance": 3.738351745883508e-14,
+            "baseBalance": 2.72743e-13
+          },
+          "digests": {
+            "equitySha256": "ef2167eae1315007bf9b6a45a69e9f353ecb3f0f65c5187213f2472b08a50f4f",
+            "fillsSha256": "ada04fcf6cd98b2a0b63121c950f74e59221d1218184f1d6be007dc58a85a8e9"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.8453187590002926,
+              "simulationSeconds": 2.74413691799964,
+              "collectionSeconds": 0.1003052040014154
+            },
+            "legacy": {
+              "wallSeconds": 2.860968896000486,
+              "simulationSeconds": 2.7948568949996115,
+              "collectionSeconds": 0.06524022600024182
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                26315,
+                26315
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 2.9103830456733704e-11,
+                "fee": 4.440892098500626e-15,
+                "quantity": 4.163336342344337e-17
+              }
+            },
+            "metrics": {
+              "fees": [
+                9580.488690385411,
+                9580.48869038541
+              ],
+              "profitFactor": [
+                0.11822811066462274,
+                0.11822811066462272
+              ],
+              "equity": [
+                1.625909311681746e-08,
+                1.625909313720906e-08
+              ],
+              "quoteBalance": [
+                3.738351745883508e-14,
+                3.740390905904746e-14
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 3.637978807091713e-12,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {
+              "fees": [
+                9580.1181640625,
+                9580.48869038541
+              ]
+            },
+            "backtesting": {},
+            "vectorbt": {
+              "trades": [
+                12467,
+                13157
+              ],
+              "executions": [
+                24935,
+                26315
+              ],
+              "equity": [
+                0.0,
+                1.625909313720906e-08
+              ],
+              "baseBalance": [
+                0.0,
+                2.72743e-13
+              ]
+            }
+          },
+          "legacyFillFingerprint": {
+            "executions": 26315,
+            "sha256": "492ba04d0f5b81fb70e7bf0e61fc8ebe6872c7d24a7628fa94a9cba6ccc919ea"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -1.0,
+            "drawdown": 1.0,
+            "trades": 12467,
+            "fees": 9580.488690335911,
+            "profitFactor": 0.11822811066452492,
+            "executions": 24935,
+            "equity": 0.0,
+            "quoteBalance": 0.0,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -1.0,
+            "drawdown": 1.0,
+            "trades": 12467,
+            "fees": 9580.488690335911,
+            "profitFactor": 0.11822811066452492,
+            "executions": 24935,
+            "equity": 0.0,
+            "quoteBalance": 0.0,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "82839abc1fa64d4e73e8bb2745e06391a272598480e41ed7e985c79f8805c629",
+            "fillsSha256": "955a75ac97014abf3093334419486f73a34d33c56741fee234ad5f63f79dd33d"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.10311855799955083,
+              "simulationSeconds": 0.013406905000010738,
+              "collectionSeconds": 0.08921021599962842
+            },
+            "legacy": {
+              "wallSeconds": 2.413203883999813,
+              "simulationSeconds": 0.503450234000411,
+              "collectionSeconds": 1.9092499309990671
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                24935,
+                24935
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {
+              "trades": [
+                13157,
+                12467
+              ],
+              "executions": [
+                26315,
+                24935
+              ],
+              "equity": [
+                1.6259092507e-08,
+                0.0
+              ],
+              "baseBalance": [
+                2.72743e-13,
+                0.0
+              ]
+            },
+            "gpu": {
+              "trades": [
+                13157,
+                12467
+              ],
+              "fees": [
+                9580.1181640625,
+                9580.488690335911
+              ],
+              "executions": [
+                26315,
+                24935
+              ],
+              "equity": [
+                1.6258956847536865e-08,
+                0.0
+              ],
+              "baseBalance": [
+                2.7274132930431294e-13,
+                0.0
+              ]
+            },
+            "backtesting": {
+              "trades": [
+                13157,
+                12467
+              ],
+              "executions": [
+                26315,
+                24935
+              ],
+              "equity": [
+                1.625909311681746e-08,
+                0.0
+              ],
+              "baseBalance": [
+                2.72743e-13,
+                0.0
+              ]
+            },
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 24935,
+            "sha256": "6cb0463461cffdc71c2c40f91db1de57e1f30d98f7a9cdd1ccc302fbdb797762"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            26315,
+            24935
+          ],
+          "mismatches": 1380,
+          "first": {
+            "index": 24935,
+            "fields": [
+              "length"
+            ],
+            "before": {
+              "t": 1794463500,
+              "side": "sell",
+              "reason": "market",
+              "price": 73620.7,
+              "quantity": 9.98954e-13,
+              "fee": 7.35436927478e-11
+            },
+            "after": null
+          },
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.8633983245308627e-12,
+            "quantity": 2.1163626406917047e-15
+          }
+        },
+        "metrics": {
+          "trades": [
+            13157,
+            12467
+          ],
+          "executions": [
+            26315,
+            24935
+          ],
+          "equity": [
+            1.625909313720906e-08,
+            0.0
+          ],
+          "baseBalance": [
+            2.72743e-13,
+            0.0
+          ]
+        },
+        "maxMinuteEquityAbsoluteDifference": 7.359796705897355e-08,
+        "firstMinuteEquityMismatch": 498599,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 4316593,
+      "params": [
+        5,
+        6,
+        84,
+        17,
+        11
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.9504148248658212,
+            "drawdown": 0.9523361029266337,
+            "trades": 1351,
+            "fees": 9124.545490978038,
+            "profitFactor": 0.43537916748247824,
+            "executions": 2702,
+            "equity": 495.8517513417884,
+            "quoteBalance": 495.8517513417884,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.9504148248658213,
+            "drawdown": 0.952336102926634,
+            "trades": 1351,
+            "fees": 9124.545490978026,
+            "profitFactor": 0.4353791674824774,
+            "executions": 2702,
+            "equity": 495.85175134178724,
+            "quoteBalance": 495.85175134178724,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "6527da4ed4c8ed253cc1852de9d03a52e7153af77464521056209218e37d32ef",
+            "fillsSha256": "a5752a85e3f6149a8c7b496397de1416f54ccd195ef4da1fd60132ae6b2bfc2f"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.437284596999234,
+              "simulationSeconds": 2.4273080129987648,
+              "collectionSeconds": 0.009949842000423814
+            },
+            "legacy": {
+              "wallSeconds": 2.4485829820005165,
+              "simulationSeconds": 2.4367140979993565,
+              "collectionSeconds": 0.011843779000628274
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                2702,
+                2702
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 2.9103830456733704e-11,
+                "fee": 1.509903313490213e-14,
+                "quantity": 2.0816681711721685e-16
+              }
+            },
+            "metrics": {
+              "roi": [
+                -0.9504148248658213,
+                -0.9504148248658212
+              ],
+              "drawdown": [
+                0.952336102926634,
+                0.9523361029266337
+              ],
+              "fees": [
+                9124.545490978026,
+                9124.545490978038
+              ],
+              "profitFactor": [
+                0.4353791674824774,
+                0.43537916748247824
+              ],
+              "equity": [
+                495.85175134178724,
+                495.8517513417884
+              ],
+              "quoteBalance": [
+                495.85175134178724,
+                495.8517513417884
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 1.4551915228366852e-11,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 2702,
+            "sha256": "7ffae4c299e9944875f9efbf18eaa00f8f7defdddae8798dafb701571fdfb12f"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -0.9504148248658143,
+            "drawdown": 0.9523361029266272,
+            "trades": 1351,
+            "fees": 9124.545490977904,
+            "profitFactor": 0.43537916748249317,
+            "executions": 2702,
+            "equity": 495.85175134185744,
+            "quoteBalance": 495.85175134185744,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.9504148248658143,
+            "drawdown": 0.9523361029266272,
+            "trades": 1351,
+            "fees": 9124.545490977904,
+            "profitFactor": 0.43537916748249317,
+            "executions": 2702,
+            "equity": 495.85175134185744,
+            "quoteBalance": 495.85175134185744,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "375ea7d70cc322a6f69ffaa2def92411f69ff993bb14a285bd6e6cc76dafb244",
+            "fillsSha256": "ce549b4e2c85392dfe4b628a828146502ca575890a7f232b4559bff3b4595a2e"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.03068750199963688,
+              "simulationSeconds": 0.0114892889996554,
+              "collectionSeconds": 0.019138728001053096
+            },
+            "legacy": {
+              "wallSeconds": 2.16328025599978,
+              "simulationSeconds": 0.514742737999768,
+              "collectionSeconds": 1.6483652700007951
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                2702,
+                2702
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 2702,
+            "sha256": "7ffae4c299e9944875f9efbf18eaa00f8f7defdddae8798dafb701571fdfb12f"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            2702,
+            2702
+          ],
+          "mismatches": 0,
+          "first": null,
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.9380053117856733e-12,
+            "quantity": 2.733924198139448e-15
+          }
+        },
+        "metrics": {},
+        "maxMinuteEquityAbsoluteDifference": 1.9690560293383896e-10,
+        "firstMinuteEquityMismatch": null,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 8441999,
+      "params": [
+        5,
+        104,
+        155,
+        24,
+        30
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.6870320679340856,
+            "drawdown": 0.6934609234207563,
+            "trades": 432,
+            "fees": 4934.528114385066,
+            "profitFactor": 0.5238967102858381,
+            "executions": 864,
+            "equity": 3129.6793206591447,
+            "quoteBalance": 3129.6793206591447,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.6870320679340856,
+            "drawdown": 0.6934609234207563,
+            "trades": 432,
+            "fees": 4934.528114385064,
+            "profitFactor": 0.5238967102858381,
+            "executions": 864,
+            "equity": 3129.679320659144,
+            "quoteBalance": 3129.679320659144,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "7831e7e7d0ec8ee2cd95e9c7190030653ed265f826e56fd664d65c43d8b39c1b",
+            "fillsSha256": "6523a02243f1562feeafd2d2df35438bb676a7c5910217c1ded7161d7704fc81"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.3042896530005237,
+              "simulationSeconds": 2.298456858001373,
+              "collectionSeconds": 0.0058183509991067695
+            },
+            "legacy": {
+              "wallSeconds": 2.4002113649985404,
+              "simulationSeconds": 2.3931386379990727,
+              "collectionSeconds": 0.00706079700103146
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                864,
+                864
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 1.4551915228366852e-11,
+                "fee": 6.217248937900877e-15,
+                "quantity": 8.326672684688674e-17
+              }
+            },
+            "metrics": {
+              "fees": [
+                4934.528114385064,
+                4934.528114385066
+              ],
+              "equity": [
+                3129.679320659144,
+                3129.6793206591447
+              ],
+              "quoteBalance": [
+                3129.679320659144,
+                3129.6793206591447
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 5.4569682106375694e-12,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 864,
+            "sha256": "35b53c7a69f67b69edefccd39a27fb5e468ef232c2171be1f22e01f7f6e3e37f"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -0.6870320679340718,
+            "drawdown": 0.6934609234207427,
+            "trades": 432,
+            "fees": 4934.5281143848915,
+            "profitFactor": 0.5238967102858505,
+            "executions": 864,
+            "equity": 3129.6793206592815,
+            "quoteBalance": 3129.6793206592815,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.6870320679340718,
+            "drawdown": 0.6934609234207427,
+            "trades": 432,
+            "fees": 4934.5281143848915,
+            "profitFactor": 0.5238967102858505,
+            "executions": 864,
+            "equity": 3129.6793206592815,
+            "quoteBalance": 3129.6793206592815,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "23d2c6aa77b8b6bead4d4972ec084e7e0e63f09bea7582791f116fde2b5e2200",
+            "fillsSha256": "4dd3444e71fdab54025f1c1f8d61f801a8ad9332b94285de1f32a5adc437cf48"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.025676863000626327,
+              "simulationSeconds": 0.01601682399996207,
+              "collectionSeconds": 0.009623361998819746
+            },
+            "legacy": {
+              "wallSeconds": 2.1137929760006955,
+              "simulationSeconds": 0.3993608620003215,
+              "collectionSeconds": 1.7144080889993347
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                864,
+                864
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 864,
+            "sha256": "35b53c7a69f67b69edefccd39a27fb5e468ef232c2171be1f22e01f7f6e3e37f"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            864,
+            864
+          ],
+          "mismatches": 0,
+          "first": null,
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.8456347561368602e-12,
+            "quantity": 2.3869795029440866e-15
+          }
+        },
+        "metrics": {},
+        "maxMinuteEquityAbsoluteDifference": 1.6007106751203537e-10,
+        "firstMinuteEquityMismatch": null,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 10552499,
+      "params": [
+        15,
+        43,
+        71,
+        24,
+        30
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.5711171435615188,
+            "drawdown": 0.587020813087278,
+            "trades": 287,
+            "fees": 3902.4914072147612,
+            "profitFactor": 0.5619999266460887,
+            "executions": 574,
+            "equity": 4288.828564384812,
+            "quoteBalance": 4288.828564384812,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.571117143561519,
+            "drawdown": 0.5870208130872783,
+            "trades": 287,
+            "fees": 3902.4914072147612,
+            "profitFactor": 0.5619999266460891,
+            "executions": 574,
+            "equity": 4288.82856438481,
+            "quoteBalance": 4288.82856438481,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "a506387cf7bab2da8b5df9b410f4c1287884d8d1ca94406e76e861c79bed5fb1",
+            "fillsSha256": "d7dafe46c4f8fafd03d926cb604cd36749eb8da9b4ea6f46e2a6ecc26269866f"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.387508505000369,
+              "simulationSeconds": 2.3793394990007073,
+              "collectionSeconds": 0.008159000000887318
+            },
+            "legacy": {
+              "wallSeconds": 2.41329695100103,
+              "simulationSeconds": 2.406875183000011,
+              "collectionSeconds": 0.006405934998838347
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                574,
+                574
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 1.4551915228366852e-11,
+                "fee": 6.217248937900877e-15,
+                "quantity": 8.326672684688674e-17
+              }
+            },
+            "metrics": {
+              "roi": [
+                -0.571117143561519,
+                -0.5711171435615188
+              ],
+              "drawdown": [
+                0.5870208130872783,
+                0.587020813087278
+              ],
+              "profitFactor": [
+                0.5619999266460891,
+                0.5619999266460887
+              ],
+              "equity": [
+                4288.82856438481,
+                4288.828564384812
+              ],
+              "quoteBalance": [
+                4288.82856438481,
+                4288.828564384812
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 5.4569682106375694e-12,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 574,
+            "sha256": "49adf9d7f1e2157ac5ac88553467d4e80494548fb643f01859f7fda4d9e8805a"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -0.5711171435615061,
+            "drawdown": 0.5870208130872661,
+            "trades": 287,
+            "fees": 3902.491407214604,
+            "profitFactor": 0.5619999266460995,
+            "executions": 574,
+            "equity": 4288.8285643849385,
+            "quoteBalance": 4288.8285643849385,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.5711171435615061,
+            "drawdown": 0.5870208130872661,
+            "trades": 287,
+            "fees": 3902.491407214604,
+            "profitFactor": 0.5619999266460995,
+            "executions": 574,
+            "equity": 4288.8285643849385,
+            "quoteBalance": 4288.8285643849385,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "618c6752512873e3d312468765aaa85aa96891220bcf84f7b1215d7a5f6dab3e",
+            "fillsSha256": "bf7c306332d6e5cf81bed790050392628d8f0b360cefcc5bdf14b4f96cd01b78"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.025965438999264734,
+              "simulationSeconds": 0.012805514001229312,
+              "collectionSeconds": 0.013140117000148166
+            },
+            "legacy": {
+              "wallSeconds": 2.1544534730001033,
+              "simulationSeconds": 0.3891146360001585,
+              "collectionSeconds": 1.7653220949996467
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                574,
+                574
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 574,
+            "sha256": "49adf9d7f1e2157ac5ac88553467d4e80494548fb643f01859f7fda4d9e8805a"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            574,
+            574
+          ],
+          "mismatches": 0,
+          "first": null,
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.865174681370263e-12,
+            "quantity": 2.248201624865942e-15
+          }
+        },
+        "metrics": {},
+        "maxMinuteEquityAbsoluteDifference": 1.509761204943061e-10,
+        "firstMinuteEquityMismatch": null,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 10552500,
+      "params": [
+        15,
+        43,
+        72,
+        5,
+        10
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.47122897532751473,
+            "drawdown": 0.48662822517796767,
+            "trades": 281,
+            "fees": 4203.573982022466,
+            "profitFactor": 0.4872507964406699,
+            "executions": 562,
+            "equity": 5287.710246724852,
+            "quoteBalance": 5287.710246724852,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.47122897532751573,
+            "drawdown": 0.486628225177969,
+            "trades": 281,
+            "fees": 4203.573982022463,
+            "profitFactor": 0.4872507964406696,
+            "executions": 562,
+            "equity": 5287.710246724842,
+            "quoteBalance": 5287.710246724842,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "9c3d22c47812f1cbc01d2be5680deee945f4330900d240e57eb90bf6351e5b29",
+            "fillsSha256": "18be8ca2d72859884e6449c1176e5ca4ed9b54707a9669d599e7a195ae4d93f3"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.223731076999684,
+              "simulationSeconds": 2.218863076001071,
+              "collectionSeconds": 0.00485270299941476
+            },
+            "legacy": {
+              "wallSeconds": 2.210997629999838,
+              "simulationSeconds": 2.203597969000839,
+              "collectionSeconds": 0.0073829149987432174
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                562,
+                562
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 2.9103830456733704e-11,
+                "fee": 1.4210854715202004e-14,
+                "quantity": 2.0816681711721685e-16
+              }
+            },
+            "metrics": {
+              "roi": [
+                -0.47122897532751573,
+                -0.47122897532751473
+              ],
+              "drawdown": [
+                0.486628225177969,
+                0.48662822517796767
+              ],
+              "fees": [
+                4203.573982022463,
+                4203.573982022466
+              ],
+              "profitFactor": [
+                0.4872507964406696,
+                0.4872507964406699
+              ],
+              "equity": [
+                5287.710246724842,
+                5287.710246724852
+              ],
+              "quoteBalance": [
+                5287.710246724842,
+                5287.710246724852
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 1.4551915228366852e-11,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 562,
+            "sha256": "db4ea41e08c21d3a202d5c3a56ccbcd7be9295a52c33b9bc3d6e674a14fe574d"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -0.47122897532750085,
+            "drawdown": 0.4866282251779548,
+            "trades": 281,
+            "fees": 4203.573982022298,
+            "profitFactor": 0.4872507964406836,
+            "executions": 562,
+            "equity": 5287.7102467249915,
+            "quoteBalance": 5287.7102467249915,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.47122897532750085,
+            "drawdown": 0.4866282251779548,
+            "trades": 281,
+            "fees": 4203.573982022298,
+            "profitFactor": 0.4872507964406836,
+            "executions": 562,
+            "equity": 5287.7102467249915,
+            "quoteBalance": 5287.7102467249915,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "44e809db5f106d1ddc9d7261ebb2dd0370ad42263d56d433a8648517a46ef598",
+            "fillsSha256": "bb1e1807c77dfbffe389bc6617528d80bfc9069bb2058b6dcc30bafc105e1177"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.022715069999321713,
+              "simulationSeconds": 0.011214120999284205,
+              "collectionSeconds": 0.01147668799967505
+            },
+            "legacy": {
+              "wallSeconds": 2.134151501000815,
+              "simulationSeconds": 0.3943798770014837,
+              "collectionSeconds": 1.739752684999985
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                562,
+                562
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 562,
+            "sha256": "db4ea41e08c21d3a202d5c3a56ccbcd7be9295a52c33b9bc3d6e674a14fe574d"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            562,
+            562
+          ],
+          "mismatches": 0,
+          "first": null,
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.9131363160340698e-12,
+            "quantity": 2.42861286636753e-15
+          }
+        },
+        "metrics": {},
+        "maxMinuteEquityAbsoluteDifference": 1.4097167877480388e-10,
+        "firstMinuteEquityMismatch": null,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 16760495,
+      "params": [
+        30,
+        99,
+        126,
+        23,
+        27
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.16584760984840774,
+            "drawdown": 0.3121572697603559,
+            "trades": 89,
+            "fees": 1760.5958664355417,
+            "profitFactor": 0.7962934239417789,
+            "executions": 179,
+            "equity": 8341.523901515922,
+            "quoteBalance": 7.275957614183426e-12,
+            "baseBalance": 0.1399276988030469
+          },
+          "legacyMetrics": {
+            "roi": -0.1658476098484052,
+            "drawdown": 0.31215726976035457,
+            "trades": 89,
+            "fees": 1760.5958664355437,
+            "profitFactor": 0.7962934239417809,
+            "executions": 179,
+            "equity": 8341.523901515948,
+            "quoteBalance": 9.094947017729282e-12,
+            "baseBalance": 0.1399276988030473
+          },
+          "digests": {
+            "equitySha256": "7cb2c6236f284f4bb0b403212050e4d2e7ddf76def3525f667f892ffaad47a76",
+            "fillsSha256": "e93707dc4eefd786c98224468131ce6b794b49c17d13931ea23ea2970e3dfda4"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.2949782309988223,
+              "simulationSeconds": 2.2874826970000868,
+              "collectionSeconds": 0.007488933999411529
+            },
+            "legacy": {
+              "wallSeconds": 2.27928143400095,
+              "simulationSeconds": 2.2724537100002635,
+              "collectionSeconds": 0.0068234329992264975
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                179,
+                179
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 1.4551915228366852e-11,
+                "fee": 2.6645352591003757e-14,
+                "quantity": 4.163336342344337e-16
+              }
+            },
+            "metrics": {
+              "roi": [
+                -0.1658476098484052,
+                -0.16584760984840774
+              ],
+              "drawdown": [
+                0.31215726976035457,
+                0.3121572697603559
+              ],
+              "fees": [
+                1760.5958664355437,
+                1760.5958664355417
+              ],
+              "profitFactor": [
+                0.7962934239417809,
+                0.7962934239417789
+              ],
+              "equity": [
+                8341.523901515948,
+                8341.523901515922
+              ],
+              "quoteBalance": [
+                9.094947017729282e-12,
+                7.275957614183426e-12
+              ],
+              "baseBalance": [
+                0.1399276988030473,
+                0.1399276988030469
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 2.7284841053187847e-11,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 179,
+            "sha256": "a5d1c3d853183ae610cd925ead19d0097aa0d501e087237e9bf7c3dda6b2e44f"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -0.16584760984839686,
+            "drawdown": 0.31215726976035074,
+            "trades": 89,
+            "fees": 1760.5958664354534,
+            "profitFactor": 0.7962934239417897,
+            "executions": 179,
+            "equity": 8341.523901516031,
+            "quoteBalance": 0.0,
+            "baseBalance": 0.13992769880304884
+          },
+          "legacyMetrics": {
+            "roi": -0.16584760984839686,
+            "drawdown": 0.31215726976035074,
+            "trades": 89,
+            "fees": 1760.5958664354534,
+            "profitFactor": 0.7962934239417897,
+            "executions": 179,
+            "equity": 8341.523901516031,
+            "quoteBalance": 0.0,
+            "baseBalance": 0.13992769880304884
+          },
+          "digests": {
+            "equitySha256": "d3c52814ce4553fef83bc666438435cecfc6278f008e3344af3e7ac824a69c8d",
+            "fillsSha256": "fda9f7f8e4af60a5a94e93f1401aa92316c4e4716bbaa62ea7226de037f4fa29"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.018252477000714862,
+              "simulationSeconds": 0.008446198000456207,
+              "collectionSeconds": 0.009796374999496038
+            },
+            "legacy": {
+              "wallSeconds": 2.032684961999621,
+              "simulationSeconds": 0.48900892099845805,
+              "collectionSeconds": 1.543667911000739
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                179,
+                179
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 179,
+            "sha256": "a5d1c3d853183ae610cd925ead19d0097aa0d501e087237e9bf7c3dda6b2e44f"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            179,
+            179
+          ],
+          "mismatches": 0,
+          "first": null,
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.9824142327706795e-12,
+            "quantity": 1.942890293094024e-15
+          }
+        },
+        "metrics": {},
+        "maxMinuteEquityAbsoluteDifference": 1.1095835361629725e-10,
+        "firstMinuteEquityMismatch": null,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 16884000,
+      "params": [
+        60,
+        5,
+        6,
+        5,
+        10
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.9184643162113786,
+            "drawdown": 0.9196393239919769,
+            "trades": 1115,
+            "fees": 8576.608663219715,
+            "profitFactor": 0.39340642822850747,
+            "executions": 2231,
+            "equity": 815.3568378862136,
+            "quoteBalance": 6.821210263296962e-13,
+            "baseBalance": 0.01367747756594126
+          },
+          "legacyMetrics": {
+            "roi": -0.9184643162113788,
+            "drawdown": 0.9196393239919768,
+            "trades": 1115,
+            "fees": 8576.60866321971,
+            "profitFactor": 0.3934064282285076,
+            "executions": 2231,
+            "equity": 815.3568378862125,
+            "quoteBalance": 7.958078640513122e-13,
+            "baseBalance": 0.013677477565941239
+          },
+          "digests": {
+            "equitySha256": "994fea8be735a6ee0f1f43d00e28bf909a7cf837ecc0f364c9fc6366e3878df6",
+            "fillsSha256": "25e02f23916169fa8033e9f35c3772fa79170ea8a2405105b064b32eb6396488"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.3467249979985354,
+              "simulationSeconds": 2.3343533799998113,
+              "collectionSeconds": 0.012349353999525192
+            },
+            "legacy": {
+              "wallSeconds": 2.3135391300002084,
+              "simulationSeconds": 2.3016971880006167,
+              "collectionSeconds": 0.01179013299952203
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                2231,
+                2231
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 2.9103830456733704e-11,
+                "fee": 1.2434497875801753e-14,
+                "quantity": 1.8041124150158794e-16
+              }
+            },
+            "metrics": {
+              "roi": [
+                -0.9184643162113788,
+                -0.9184643162113786
+              ],
+              "drawdown": [
+                0.9196393239919768,
+                0.9196393239919769
+              ],
+              "fees": [
+                8576.60866321971,
+                8576.608663219715
+              ],
+              "profitFactor": [
+                0.3934064282285076,
+                0.39340642822850747
+              ],
+              "equity": [
+                815.3568378862125,
+                815.3568378862136
+              ],
+              "quoteBalance": [
+                7.958078640513122e-13,
+                6.821210263296962e-13
+              ],
+              "baseBalance": [
+                0.013677477565941239,
+                0.01367747756594126
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 1.2732925824820995e-11,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 2231,
+            "sha256": "b7ef8c0fd3db396ee3b1fe3072f01cfd79c09fd35f18c096b8b3f10a9bca17db"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -0.9184643162113694,
+            "drawdown": 0.9196393239919677,
+            "trades": 1115,
+            "fees": 8576.608663219542,
+            "profitFactor": 0.39340642822852273,
+            "executions": 2231,
+            "equity": 815.3568378863059,
+            "quoteBalance": 0.0,
+            "baseBalance": 0.01367747756594282
+          },
+          "legacyMetrics": {
+            "roi": -0.9184643162113694,
+            "drawdown": 0.9196393239919677,
+            "trades": 1115,
+            "fees": 8576.608663219542,
+            "profitFactor": 0.39340642822852273,
+            "executions": 2231,
+            "equity": 815.3568378863059,
+            "quoteBalance": 0.0,
+            "baseBalance": 0.01367747756594282
+          },
+          "digests": {
+            "equitySha256": "eb2d0752e6f6c4ba0e6c12ad719ddaf3191c904b6893cd45244928c620d65195",
+            "fillsSha256": "ab3677661035884f19b4ab5b7d20bcbe7bc88a81713b4542430f4e4ca557b0d2"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.025531895000312943,
+              "simulationSeconds": 0.01150019599845109,
+              "collectionSeconds": 0.013878301000659121
+            },
+            "legacy": {
+              "wallSeconds": 2.1224039049993735,
+              "simulationSeconds": 0.4664591559994733,
+              "collectionSeconds": 1.6557136280007398
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                2231,
+                2231
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 2231,
+            "sha256": "b7ef8c0fd3db396ee3b1fe3072f01cfd79c09fd35f18c096b8b3f10a9bca17db"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            2231,
+            2231
+          ],
+          "mismatches": 0,
+          "first": null,
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.9682033780554775e-12,
+            "quantity": 2.706168622523819e-15
+          }
+        },
+        "metrics": {},
+        "maxMinuteEquityAbsoluteDifference": 1.787157088983804e-10,
+        "firstMinuteEquityMismatch": null,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 19831181,
+      "params": [
+        60,
+        62,
+        126,
+        6,
+        30
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.18355104330764238,
+            "drawdown": 0.18484031540024393,
+            "trades": 40,
+            "fees": 719.9936484146883,
+            "profitFactor": 0.29279809053113387,
+            "executions": 80,
+            "equity": 8164.489566923577,
+            "quoteBalance": 8164.489566923577,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.18355104330764194,
+            "drawdown": 0.18484031540024357,
+            "trades": 40,
+            "fees": 719.9936484146886,
+            "profitFactor": 0.29279809053113404,
+            "executions": 80,
+            "equity": 8164.48956692358,
+            "quoteBalance": 8164.48956692358,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "8e4ce85cb0ffcc460fe845e99a34d9b06144658840b3e642d41c4deaa81e1e2d",
+            "fillsSha256": "8c2362887f99147ca1f33a9fe8ea3654b2e347f9c723a5ce6bef7fbd06a9767f"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.055843701999038,
+              "simulationSeconds": 2.0521317460006685,
+              "collectionSeconds": 0.0037074200008646585
+            },
+            "legacy": {
+              "wallSeconds": 2.0439847409998038,
+              "simulationSeconds": 2.040664743000889,
+              "collectionSeconds": 0.0033163899988721823
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                80,
+                80
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 2.9103830456733704e-11,
+                "fee": 8.881784197001252e-15,
+                "quantity": 1.1102230246251565e-16
+              }
+            },
+            "metrics": {
+              "roi": [
+                -0.18355104330764194,
+                -0.18355104330764238
+              ],
+              "drawdown": [
+                0.18484031540024357,
+                0.18484031540024393
+              ],
+              "fees": [
+                719.9936484146886,
+                719.9936484146883
+              ],
+              "profitFactor": [
+                0.29279809053113404,
+                0.29279809053113387
+              ],
+              "equity": [
+                8164.48956692358,
+                8164.489566923577
+              ],
+              "quoteBalance": [
+                8164.48956692358,
+                8164.489566923577
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 9.094947017729282e-12,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 80,
+            "sha256": "69bbd536723cba305f7882ef5a28f1206ca1ca6a01d007537e1219db61f70150"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -0.18355104330764038,
+            "drawdown": 0.18484031540024193,
+            "trades": 40,
+            "fees": 719.9936484146501,
+            "profitFactor": 0.29279809053113764,
+            "executions": 80,
+            "equity": 8164.489566923597,
+            "quoteBalance": 8164.489566923597,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.18355104330764038,
+            "drawdown": 0.18484031540024193,
+            "trades": 40,
+            "fees": 719.9936484146501,
+            "profitFactor": 0.29279809053113764,
+            "executions": 80,
+            "equity": 8164.489566923597,
+            "quoteBalance": 8164.489566923597,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "95ae3bc4a942b2a57c325fbe7e1edc8ff66d759e8c4d03089a9085ac7fa1d91a",
+            "fillsSha256": "f02695a78017a818eadae4f113d12a689db62eb27e0f8d0a2a37315885dca611"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.01948546500170778,
+              "simulationSeconds": 0.01050118700004532,
+              "collectionSeconds": 0.008961777999502374
+            },
+            "legacy": {
+              "wallSeconds": 2.203003960999922,
+              "simulationSeconds": 0.37895408799886354,
+              "collectionSeconds": 1.8240425590011
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                80,
+                80
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 80,
+            "sha256": "69bbd536723cba305f7882ef5a28f1206ca1ca6a01d007537e1219db61f70150"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            80,
+            80
+          ],
+          "mismatches": 0,
+          "first": null,
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.9397816686250735e-12,
+            "quantity": 4.996003610813204e-16
+          }
+        },
+        "metrics": {},
+        "maxMinuteEquityAbsoluteDifference": 2.9103830456733704e-11,
+        "firstMinuteEquityMismatch": null,
+        "minuteEquityBitwiseEqual": false
+      }
+    },
+    {
+      "id": 21104999,
+      "params": [
+        60,
+        104,
+        155,
+        24,
+        30
+      ],
+      "engines": {
+        "backtesting": {
+          "metrics": {
+            "roi": -0.0433172256716865,
+            "drawdown": 0.13213221918315574,
+            "trades": 35,
+            "fees": 724.4880247538591,
+            "profitFactor": 0.9025907823701992,
+            "executions": 70,
+            "equity": 9566.827743283135,
+            "quoteBalance": 9566.827743283135,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.043317225671686166,
+            "drawdown": 0.13213221918315554,
+            "trades": 35,
+            "fees": 724.4880247538595,
+            "profitFactor": 0.9025907823702001,
+            "executions": 70,
+            "equity": 9566.827743283138,
+            "quoteBalance": 9566.827743283138,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "777599e16f8f9644552ae2237565bda0981811bec45c66e32f862a1b7bc7a3b9",
+            "fillsSha256": "dcccd6b1da7a3aaa9fabf143f444db9713f2643a9c22d191aa30f024de167438"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 2.240542977999212,
+              "simulationSeconds": 2.2345919979998143,
+              "collectionSeconds": 0.005946441999185481
+            },
+            "legacy": {
+              "wallSeconds": 2.2114985799998976,
+              "simulationSeconds": 2.2044562560004124,
+              "collectionSeconds": 0.0070387129999289755
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                70,
+                70
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 1.4551915228366852e-11,
+                "fee": 8.881784197001252e-15,
+                "quantity": 1.1102230246251565e-16
+              }
+            },
+            "metrics": {
+              "roi": [
+                -0.043317225671686166,
+                -0.0433172256716865
+              ],
+              "drawdown": [
+                0.13213221918315554,
+                0.13213221918315574
+              ],
+              "fees": [
+                724.4880247538595,
+                724.4880247538591
+              ],
+              "profitFactor": [
+                0.9025907823702001,
+                0.9025907823701992
+              ],
+              "equity": [
+                9566.827743283138,
+                9566.827743283135
+              ],
+              "quoteBalance": [
+                9566.827743283138,
+                9566.827743283135
+              ]
+            },
+            "maxMinuteEquityAbsoluteDifference": 9.094947017729282e-12,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": false
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 70,
+            "sha256": "ac697e42d5927c4cc574b1e286a35e4d6ab866c6764994a371f80b61417a7dff"
+          }
+        },
+        "vectorbt": {
+          "metrics": {
+            "roi": -0.04331722567168361,
+            "drawdown": 0.13213221918315396,
+            "trades": 35,
+            "fees": 724.4880247538201,
+            "profitFactor": 0.9025907823702054,
+            "executions": 70,
+            "equity": 9566.827743283164,
+            "quoteBalance": 9566.827743283164,
+            "baseBalance": 0.0
+          },
+          "legacyMetrics": {
+            "roi": -0.04331722567168361,
+            "drawdown": 0.13213221918315396,
+            "trades": 35,
+            "fees": 724.4880247538201,
+            "profitFactor": 0.9025907823702054,
+            "executions": 70,
+            "equity": 9566.827743283164,
+            "quoteBalance": 9566.827743283164,
+            "baseBalance": 0.0
+          },
+          "digests": {
+            "equitySha256": "bd642618c4a58967b1588069b94ac405e3021994f04a4e2fbdfe0c0c9f21d576",
+            "fillsSha256": "6c4dfe6414939b587fa73e33558a105368d01d0ad10987f0538d47d89bfd96aa"
+          },
+          "timings": {
+            "optimized": {
+              "wallSeconds": 0.020916780000334256,
+              "simulationSeconds": 0.010317228998246719,
+              "collectionSeconds": 0.010591400001430884
+            },
+            "legacy": {
+              "wallSeconds": 2.278978582000491,
+              "simulationSeconds": 0.3984084380008426,
+              "collectionSeconds": 1.8805584649999219
+            }
+          },
+          "legacyVsOptimized": {
+            "fills": {
+              "counts": [
+                70,
+                70
+              ],
+              "mismatches": 0,
+              "first": null,
+              "maxAbsoluteDifferences": {
+                "price": 0.0,
+                "fee": 0.0,
+                "quantity": 0.0
+              }
+            },
+            "metrics": {},
+            "maxMinuteEquityAbsoluteDifference": 0.0,
+            "firstMinuteEquityMismatch": null,
+            "minuteEquityBitwiseEqual": true
+          },
+          "archivedMetricDifferences": {
+            "ts": {},
+            "gpu": {},
+            "backtesting": {},
+            "vectorbt": {}
+          },
+          "legacyFillFingerprint": {
+            "executions": 70,
+            "sha256": "ac697e42d5927c4cc574b1e286a35e4d6ab866c6764994a371f80b61417a7dff"
+          }
+        }
+      },
+      "backtestingVsVectorbt": {
+        "fills": {
+          "counts": [
+            70,
+            70
+          ],
+          "mismatches": 0,
+          "first": null,
+          "maxAbsoluteDifferences": {
+            "price": 7.275957614183426e-12,
+            "fee": 1.9699797348948778e-12,
+            "quantity": 6.38378239159465e-16
+          }
+        },
+        "metrics": {},
+        "maxMinuteEquityAbsoluteDifference": 3.2741809263825417e-11,
+        "firstMinuteEquityMismatch": null,
+        "minuteEquityBitwiseEqual": false
+      }
+    }
+  ],
+  "controlRetries": []
+}

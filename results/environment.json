@@ -1,0 +1,17 @@
+{
+  "cpu": "13th Gen Intel Core i9-13900K",
+  "physicalCores": 24,
+  "logicalCpus": 32,
+  "memoryBytes": 67083386880,
+  "os": "Fedora Linux 45",
+  "kernel": "7.3.6-300.fc45.x86_64",
+  "python": "CPython 3.12.13",
+  "backtesting": "0.6.6",
+  "vectorbt": "1.2.2",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "numba": "0.68.1",
+  "llvmlite": "0.50.0",
+  "psutil": "7.2.2",
+  "blasThreadsPerProcess": 1
+}

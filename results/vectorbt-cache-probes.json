@@ -1,0 +1,213 @@
+{
+  "timedSeconds": 40,
+  "workers": 1,
+  "scheduler": "preliminary Linux multiprocessing slots",
+  "wrappedPortfolioMethods": [
+    {
+      "engine": "vectorbt",
+      "workers": 1,
+      "batch": 16,
+      "requestedSeconds": 40.0,
+      "wallSeconds": 40.0,
+      "elapsedWithShutdown": 40.68134229499992,
+      "stopSeconds": 0.0348861759994179,
+      "supervisorReapSeconds": 0.6460619039999074,
+      "exitCode": 0,
+      "completed": 644,
+      "completedIdRanges": [
+        [
+          0,
+          644
+        ]
+      ],
+      "perSecond": 16.1,
+      "cpuSeconds": 40.444366,
+      "meanCpuCores": 0.994174816227019,
+      "cpuPercentOfAvailable": 3.1067963007094344,
+      "peakPssBytes": 6284107776,
+      "peakRssBytes": 6717566976,
+      "setupMilestonesSeconds": {
+        "python": 0.026187888000094972,
+        "imports": 1.067537619000177,
+        "input": 1.0828731550000157,
+        "jit": 10.089922771000602,
+        "pool": 10.099281992000215
+      },
+      "summedCompletedTaskPhaseSeconds": {
+        "signals": 0.01219850599682104,
+        "simulation": 11.29496998400009,
+        "metrics": 18.458284751000065,
+        "write": 0.0034079439983543125
+      },
+      "groups": {
+        "canonical": {
+          "completed": 644,
+          "wallSeconds": 29.900431000000026,
+          "perSecond": 21.5381510721367
+        }
+      },
+      "brokerWarningsInCompletedTasks": {},
+      "failedTaskAttempts": 0,
+      "recoveredIds": [],
+      "failedIdsWithoutResult": [],
+      "taskErrors": [],
+      "stderrLineCount": 0,
+      "stderrExamples": []
+    },
+    {
+      "engine": "vectorbt",
+      "workers": 1,
+      "batch": 32,
+      "requestedSeconds": 40.0,
+      "wallSeconds": 40.0,
+      "elapsedWithShutdown": 40.73745071800022,
+      "stopSeconds": 0.03588194600069983,
+      "supervisorReapSeconds": 0.7005768919998445,
+      "exitCode": 0,
+      "completed": 612,
+      "completedIdRanges": [
+        [
+          0,
+          612
+        ]
+      ],
+      "perSecond": 15.3,
+      "cpuSeconds": 40.548805,
+      "meanCpuCores": 0.9953692311454123,
+      "cpuPercentOfAvailable": 3.1105288473294133,
+      "peakPssBytes": 9829301248,
+      "peakRssBytes": 10280697856,
+      "setupMilestonesSeconds": {
+        "python": 0.03007081699979608,
+        "imports": 1.134367740000016,
+        "input": 1.1533249570002226,
+        "jit": 10.08151357099996,
+        "pool": 10.08726162000039
+      },
+      "summedCompletedTaskPhaseSeconds": {
+        "signals": 0.01661794699884922,
+        "simulation": 10.726991251996878,
+        "metrics": 18.595762859003116,
+        "write": 0.0022309719997792854
+      },
+      "groups": {
+        "canonical": {
+          "completed": 612,
+          "wallSeconds": 29.912467144999937,
+          "perSecond": 20.459696521632445
+        }
+      },
+      "brokerWarningsInCompletedTasks": {},
+      "failedTaskAttempts": 0,
+      "recoveredIds": [],
+      "failedIdsWithoutResult": [],
+      "taskErrors": [],
+      "stderrLineCount": 0,
+      "stderrExamples": []
+    },
+    {
+      "engine": "vectorbt",
+      "workers": 1,
+      "batch": 8,
+      "requestedSeconds": 40.0,
+      "wallSeconds": 40.0,
+      "elapsedWithShutdown": 40.646134126000106,
+      "stopSeconds": 0.018856329999834998,
+      "supervisorReapSeconds": 0.6264264670007833,
+      "exitCode": 0,
+      "completed": 700,
+      "completedIdRanges": [
+        [
+          0,
+          700
+        ]
+      ],
+      "perSecond": 17.5,
+      "cpuSeconds": 40.38436,
+      "meanCpuCores": 0.9935596796195026,
+      "cpuPercentOfAvailable": 3.104873998810946,
+      "peakPssBytes": 4205079552,
+      "peakRssBytes": 4643303424,
+      "setupMilestonesSeconds": {
+        "python": 0.02694888199948764,
+        "imports": 1.080640879999919,
+        "input": 1.1002080600001136,
+        "jit": 10.087959233999754,
+        "pool": 10.096454009999434
+      },
+      "summedCompletedTaskPhaseSeconds": {
+        "signals": 0.010083760002089548,
+        "simulation": 11.933581078002135,
+        "metrics": 17.86125906199868,
+        "write": 0.005634873999042611
+      },
+      "groups": {
+        "canonical": {
+          "completed": 700,
+          "wallSeconds": 29.902733912000258,
+          "perSecond": 23.409230810132822
+        }
+      },
+      "brokerWarningsInCompletedTasks": {},
+      "failedTaskAttempts": 0,
+      "recoveredIds": [],
+      "failedIdsWithoutResult": [],
+      "taskErrors": [],
+      "stderrLineCount": 0,
+      "stderrExamples": []
+    }
+  ],
+  "numericReducers": [
+    {
+      "engine": "vectorbt",
+      "workers": 1,
+      "batch": 8,
+      "requestedSeconds": 40.0,
+      "wallSeconds": 40.0,
+      "elapsedWithShutdown": 40.61623049100035,
+      "stopSeconds": 0.015343871999903058,
+      "supervisorReapSeconds": 0.600165845000447,
+      "exitCode": 0,
+      "completed": 708,
+      "completedIdRanges": [
+        [
+          0,
+          708
+        ]
+      ],
+      "perSecond": 17.7,
+      "cpuSeconds": 40.352563,
+      "meanCpuCores": 0.9935083219734344,
+      "cpuPercentOfAvailable": 3.104713506166983,
+      "peakPssBytes": 1657531392,
+      "peakRssBytes": 2104516608,
+      "setupMilestonesSeconds": {
+        "python": 0.025963406000300893,
+        "imports": 1.0746284150000065,
+        "input": 1.090999021999778,
+        "jit": 10.023506262999945,
+        "pool": 10.031161939000413
+      },
+      "summedCompletedTaskPhaseSeconds": {
+        "signals": 0.017101081999499,
+        "simulation": 12.40735253699222,
+        "metrics": 17.21206293700834,
+        "write": 0.006923484998878848
+      },
+      "groups": {
+        "canonical": {
+          "completed": 708,
+          "wallSeconds": 29.968282926999564,
+          "perSecond": 23.624977170852052
+        }
+      },
+      "brokerWarningsInCompletedTasks": {},
+      "failedTaskAttempts": 0,
+      "recoveredIds": [],
+      "failedIdsWithoutResult": [],
+      "taskErrors": [],
+      "stderrLineCount": 0,
+      "stderrExamples": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "overlap": 484,
+  "metricDifferences": {
+    "results/raw/study/tune-vectorbt-p1-b8/completed.jsonl": [],
+    "results/raw/study/tune-vectorbt-p1-b16/completed.jsonl": [],
+    "results/raw/study/tune-vectorbt-p1-b32/completed.jsonl": [],
+    "results/raw/study/tune-vectorbt-p1-b64/completed.jsonl": [],
+    "results/raw/study/tune-vectorbt-p2-b8/completed.jsonl": [],
+    "results/raw/study/tune-vectorbt-p4-b8/completed.jsonl": [],
+    "results/raw/study/tune-vectorbt-p8-b8/completed.jsonl": [],
+    "results/raw/study/tune-vectorbt-p16-b8/completed.jsonl": [],
+    "results/raw/study/tune-vectorbt-p24-b8/completed.jsonl": []
+  }
+}

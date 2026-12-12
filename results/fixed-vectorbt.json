@@ -1,0 +1,90 @@
+{
+  "engine": "vectorbt",
+  "workers": 24,
+  "batch": 8,
+  "requestedSeconds": 1800.0,
+  "wallSeconds": 16.869371206001233,
+  "elapsedWithShutdown": 16.869371206001233,
+  "stopSeconds": 0.02320500799760339,
+  "supervisorReapSeconds": 0.49351541500072926,
+  "exitCode": 0,
+  "completed": 1280,
+  "completedIdRanges": [
+    [
+      0,
+      256
+    ],
+    [
+      4221000,
+      4221256
+    ],
+    [
+      8442000,
+      8442256
+    ],
+    [
+      12663000,
+      12663256
+    ],
+    [
+      16884000,
+      16884256
+    ]
+  ],
+  "perSecond": 75.87716129837985,
+  "cpuSeconds": 179.66166900000002,
+  "meanCpuCores": 10.650169873319633,
+  "cpuPercentOfAvailable": 33.28178085412385,
+  "peakPssBytes": 7453858816,
+  "peakRssBytes": 16890908672,
+  "setupMilestonesSeconds": {
+    "python": 0.03182972200011136,
+    "imports": 1.082237927999813,
+    "input": 1.0928721119998954,
+    "jit": 8.39930469400133,
+    "pool": 8.516716385001928
+  },
+  "summedCompletedTaskPhaseSeconds": {
+    "signals": 1.1523595019971253,
+    "simulation": 35.65926865200527,
+    "metrics": 134.30130449499484,
+    "write": 0.02063812001142651
+  },
+  "groups": {
+    "1": {
+      "completed": 256,
+      "wallSeconds": 1.840395366998564,
+      "perSecond": 139.1005457797372
+    },
+    "5": {
+      "completed": 256,
+      "wallSeconds": 1.5726211939982022,
+      "perSecond": 162.78554618048258
+    },
+    "15": {
+      "completed": 256,
+      "wallSeconds": 1.5273022369983664,
+      "perSecond": 167.61580897250647
+    },
+    "30": {
+      "completed": 256,
+      "wallSeconds": 1.5044817039997724,
+      "perSecond": 170.15826734177335
+    },
+    "60": {
+      "completed": 256,
+      "wallSeconds": 1.5084154430005583,
+      "perSecond": 169.71451809772094
+    }
+  },
+  "brokerWarningsInCompletedTasks": {},
+  "failedTaskAttempts": 0,
+  "poolFailures": [],
+  "recoveredIds": [],
+  "failedIdsWithoutResult": [],
+  "taskErrors": [],
+  "stderrLineCount": 0,
+  "stderrExamples": [],
+  "memoryRecycleThresholdGiB": 22.0,
+  "memoryRecycles": []
+}

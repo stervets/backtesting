@@ -1,0 +1,65 @@
+{
+  "engine": "backtesting",
+  "workers": 24,
+  "batch": 1,
+  "requestedSeconds": 1800.0,
+  "wallSeconds": 1800.0,
+  "elapsedWithShutdown": 1800.2260020390004,
+  "stopSeconds": 0.06153853199975856,
+  "supervisorReapSeconds": 0.1642498910005088,
+  "exitCode": 0,
+  "completed": 7506,
+  "completedIdRanges": [
+    [
+      0,
+      7501
+    ],
+    [
+      7504,
+      7506
+    ],
+    [
+      7508,
+      7509
+    ],
+    [
+      7510,
+      7512
+    ]
+  ],
+  "perSecond": 4.17,
+  "cpuSeconds": 43017.926594,
+  "meanCpuCores": 23.89584782426004,
+  "cpuPercentOfAvailable": 74.67452445081261,
+  "peakPssBytes": 6562382848,
+  "peakRssBytes": 12032086016,
+  "setupMilestonesSeconds": {
+    "python": 0.030159312000250793,
+    "imports": 0.32316549600000144,
+    "input": 0.3881508480008051,
+    "pool": 0.41293136199965375
+  },
+  "summedCompletedTaskPhaseSeconds": {
+    "signals": 2.670261398947332,
+    "simulation": 43064.65477915497,
+    "metrics": 42.44713080492693,
+    "write": 0.39735515507163655
+  },
+  "groups": {
+    "canonical": {
+      "completed": 7506,
+      "wallSeconds": 1799.6117185250005,
+      "perSecond": 4.170899712829207
+    }
+  },
+  "brokerWarningsInCompletedTasks": {
+    "insufficientMargin": 56137293
+  },
+  "failedTaskAttempts": 0,
+  "poolFailures": [],
+  "recoveredIds": [],
+  "failedIdsWithoutResult": [],
+  "taskErrors": [],
+  "stderrLineCount": 0,
+  "stderrExamples": []
+}

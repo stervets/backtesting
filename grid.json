@@ -1,0 +1,14 @@
+{
+  "timeframes": [1, 5, 15, 30, 60],
+  "fast": [5, 104],
+  "slow": [6, 155],
+  "stopPermille": [5, 24],
+  "takePermille": [10, 30],
+  "count": 21105000,
+  "capital": 10000,
+  "fee": 0.001,
+  "slippage": 0,
+  "direction": "long",
+  "order": ["tf", "fast", "slow", "stop", "take"],
+  "metrics": ["roi", "drawdown", "trades", "fees", "profitFactor", "executions", "equity", "quoteBalance", "baseBalance"]
+}
